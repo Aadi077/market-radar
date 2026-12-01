@@ -2,48 +2,48 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-11-27
+**Last updated:** 2026-12-01
 
-## Market close · 2026-11-27
+## Market close · 2026-11-30
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 728.32 | +1.62% |
-| Nasdaq 100 (QQQ) | 650.99 | +2.69% |
-| Dow 30 (DIA) | 507.60 | +1.26% |
-| Russell 2000 (IWM) | 273.79 | +1.83% |
+| S&P 500 (SPY) | 732.92 | +0.63% |
+| Nasdaq 100 (QQQ) | 658.15 | +1.10% |
+| Dow 30 (DIA) | 507.43 | -0.03% |
+| Russell 2000 (IWM) | 273.60 | -0.07% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **INTC** +5.38% · **PLTR** +5.24% · **TSLA** +5.22% · **AMD** +4.56% · **AMZN** +3.96%  
-**Top large-cap decliners:** **ABBV** -0.88% · **TMO** -0.36% · **MCD** -0.31% · **PG** -0.21% · **KO** -0.19%
+**Top large-cap gainers:** **GOOGL** +7.35% · **AVGO** +3.83% · **TSLA** +3.43% · **INTC** +3.14% · **ORCL** +3.09%  
+**Top large-cap decliners:** **ADBE** -3.56% · **CRM** -2.35% · **WMT** -2.33% · **PLTR** -2.20% · **HD** -1.89%
 
-## Biggest insider buys · filed 2026-11-25
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| **SHMD** SCHMID Group N.V. | Schuetz Arthur Josef Hermann | CFO Schmid Group N.V. | $103.9B | 60,000 | $1,731,429.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1987240/000212566726000005/0002125667-26-000005-index.htm) |
-| **COHR** COHERENT CORP. | PAGLIUCA STEPHEN G | Director | $34.7M | 169,910 | $203.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/0000899140-26-001413-index.htm) |
-| **GOLD** Gold.com, Inc. | Tether Global Investments Fund, S.I.C.A.F., S.A., TPM, S.A. de C.V., Devasini Giancarlo | 10% Owner | $5.7M | 150,000 | $38.31 | [Form 4](https://www.sec.gov/Archives/edgar/data/2050373/000110465926131976/0001104659-26-131976-index.htm) |
-| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $5.1M | 208,774 | $24.25 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000482/0001510281-26-000482-index.htm) |
-| **BORR** Borr Drilling Ltd | Troim Tor Olav | Director | $3.9M | 1,000,000 | $3.94 | [Form 4](https://www.sec.gov/Archives/edgar/data/1715497/000162828026075874/0001628280-26-075874-index.htm) |
-| **KDK** Kodiak AI, Inc. | Burnette Donald L. | Chief Executive Officer, Director, 10% Owner | $2.2M | 2,000,000 | $1.11 | [Form 4](https://www.sec.gov/Archives/edgar/data/2080471/000208047126000003/0002080471-26-000003-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.9M | 13,400 | $142.38 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000042/0001666120-26-000042-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.9M | 13,400 | $138.85 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000043/0001666120-26-000043-index.htm) |
-| **PLBY** Playboy, Inc. | Docler Holding S.a r.l., Byborg Enterprises S.A., Million S.a r.l., Gattyan Gyorgy | Director, 10% Owner | $1.7M | 1,482,000 | $1.15 | [Form 4](https://www.sec.gov/Archives/edgar/data/2044291/000101297526001116/0001012975-26-001116-index.htm) |
-| **WMB** WILLIAMS COMPANIES, INC. | Turner Robb E | Director | $978.6K | 15,000 | $65.24 | [Form 4](https://www.sec.gov/Archives/edgar/data/1405444/000140544426000010/0001405444-26-000010-index.htm) |
-
-## Biggest insider sales · filed 2026-11-25
+## Biggest insider buys · filed 2026-11-30
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **MDLN** Medline Inc. | BCP 8 Holdings Mozart Manager L.L.C., BMA VIII L.L.C., Blackstone Holdings II L.P., Blackstone Holdings I/II GP L.L.C., Blackstone Inc., Blackstone Group Management L.L.C., SCHWARZMAN STEPHEN A | 10% Owner | $821.6M | 23,436,534 | $35.06 | [Form 4](https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm) |
-| **MDLN** Medline Inc. | BX Mozart ML-2 Holdco L.P., BX Mozart ML-1 Holdco L.P., Mozart Aggregator II UNLV Holdco L.P., Mozart Aggregator UNLV Holdco L.P., Mozart Aggregator II LP, BX Mozart ML-2 Holdco GP L.L.C., BX Mozart ML-1 Holdco GP L.L.C., BCP Mozart Aggregator L.P., Blackstone Management Associates VIII L.P. | 10% Owner | $821.6M | 23,436,534 | $35.06 | [Form 4](https://www.sec.gov/Archives/edgar/data/2094487/000119312526478552/0001193125-26-478552-index.htm) |
-| **MDLN** Medline Inc. | Hellman & Friedman Capital Partners X (Parallel), L.P., HFCP X (Parallel-A), L.P., Mend Partners II, L.P., Mend Investment Holdings I, L.P., Hellman & Friedman Investors X, L.P., Mend Partners GP, LLC, Mend Investment Holdings GP, LLC, Hellman & Friedman Capital Partners X, L.P., H&F Corporate Investors X, Ltd. | 10% Owner | $789.5M | 22,521,507 | $35.06 | [Form 4](https://www.sec.gov/Archives/edgar/data/1901930/000119312526478548/0001193125-26-478548-index.htm) |
-| **MDLN** Medline Inc. | Carlyle Group Inc., Carlyle Holdings I GP Inc., Carlyle Holdings I GP Sub L.L.C., Carlyle Holdings I L.P., CG Subsidiary Holdings L.L.C., TC Group, LLC, TC Group Sub L.P., TC Group VII S1, L.L.C., TC Group VII S1, L.P. | 10% Owner | $384.6M | 10,970,262 | $35.06 | [Form 4](https://www.sec.gov/Archives/edgar/data/1790577/000149315226054235/0001493152-26-054235-index.htm) |
-| **MDLN** Medline Inc. | CP Circle ML Holdco GP, LLC, CP Circle ML-1 Holdco GP, LLC, CP Circle ML-1 Holdco, L.P., CP Circle ML-2 Holdco, L.P., CP Circle ML-3 Holdco, L.P., CP Circle ML-4 Holdco, L.P., CP Circle ML-5 Holdco, L.P., CP Circle ML-6 Holdco, L.P., CP Circle ML-7 Holdco, L.P. | 10% Owner | $384.6M | 10,970,262 | $35.06 | [Form 4](https://www.sec.gov/Archives/edgar/data/2102777/000149315226054234/0001493152-26-054234-index.htm) |
+| **LOOP** Loop Industries, Inc. | GEYGAN JEFFREY RICHART | Director | $3.2B | 16,490,000 | $195.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/0001733547-26-000004-index.htm) |
+| **KYMR** Kymera Therapeutics, Inc. | BAKER BROS. ADVISORS LP, 667, L.P., Baker Bros. Advisors (GP) LLC, Baker Brothers Life Sciences LP, BAKER FELIX, BAKER JULIAN, BBA 860W S Fund, L.P., BBA 860W G Fund, L.P. | Director, 10% Owner | $625.0M | 4,156,414 | $150.37 | [Form 4](https://www.sec.gov/Archives/edgar/data/1551139/000119312526482201/0001193125-26-482201-index.htm) |
+| **ET** Energy Transfer LP | WARREN KELCY L | Director | $18.8M | 1,000,000 | $18.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/1276187/000119312526482256/0001193125-26-482256-index.htm) |
+| **HOOD** Robinhood Markets, Inc. | Malka Meyer | Director | $15.0M | 240,500 | $62.36 | [Form 4](https://www.sec.gov/Archives/edgar/data/1571355/000110465926132872/0001104659-26-132872-index.htm) |
+| **BH** Biglari Holdings Inc. | BIGLARI, SARDAR, BIGLARI CAPITAL CORP., LION FUND, L.P. | Chairman and CEO, Director, 10% Owner | $4.3M | 11,570 | $370.72 | [Form 4](https://www.sec.gov/Archives/edgar/data/1334429/000092189526003269/0000921895-26-003269-index.htm) |
+| **COHR** COHERENT CORP. | PAGLIUCA STEPHEN G | Director | $2.2M | 11,250 | $195.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm) |
+| **BORR** Borr Drilling Ltd | Troim Tor Olav | Director | $2.1M | 500,000 | $4.18 | [Form 4](https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $2.0M | 13,400 | $149.27 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/0001666120-26-000044-index.htm) |
+| **FIVN** Five9, Inc. | Mathradas Amit | Chief Executive Officer | $1.5M | 61,957 | $24.13 | [Form 4](https://www.sec.gov/Archives/edgar/data/1288847/000177068626000012/0001770686-26-000012-index.htm) |
+| **RELY** Remitly Global, Inc. | Gunningham Sebastian J | Chief Executive Officer, Director | $1.1M | 50,000 | $21.78 | [Form 4](https://www.sec.gov/Archives/edgar/data/1392259/000139225926000009/0001392259-26-000009-index.htm) |
 
-Full list: [`data/insider/2026/11/2026-11-25.md`](data/insider/2026/11/2026-11-25.md)
+## Biggest insider sales · filed 2026-11-30
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **IHT** INNSUITES HOSPITALITY TRUST | WIRTH JAMES F | President & CEO, 10% Owner | $625.4M | 25,000 | $25,015.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/82473/000149315226054715/0001493152-26-054715-index.htm) |
+| **CTRI** Centuri Holdings, Inc. | ICAHN CARL C, ICAHN PARTNERS LP | 10% Owner | $55.8M | 2,544,653 | $21.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1981599/000153949726003130/0001539497-26-003130-index.htm) |
+| **APH** AMPHENOL CORP /DE/ | WALTER LUC | President, HES Division | $42.9M | 568,460 | $75.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/0001104659-26-132798-index.htm) |
+| **AAPL** Apple Inc. | Khan Sabih | COO | $38.8M | 110,000 | $352.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/0001140361-26-046128-index.htm) |
+| **ESTC** Elastic N.V. | Banon Shay | Chief Technology Officer, Director | $33.4M | 400,000 | $83.58 | [Form 4](https://www.sec.gov/Archives/edgar/data/1753445/000112329226001570/0001123292-26-001570-index.htm) |
+
+Full list: [`data/insider/2026/11/2026-11-30.md`](data/insider/2026/11/2026-11-30.md)
 
 ## Latest weekly recap
 
