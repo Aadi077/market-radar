@@ -2,7 +2,7 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-02
 
 ## Market close · 2026-11-30
 
@@ -18,32 +18,32 @@ An automatically updated record of **insider trading** (SEC Form 4 open-market b
 **Top large-cap gainers:** **GOOGL** +7.35% · **AVGO** +3.83% · **TSLA** +3.43% · **INTC** +3.14% · **ORCL** +3.09%  
 **Top large-cap decliners:** **ADBE** -3.56% · **CRM** -2.35% · **WMT** -2.33% · **PLTR** -2.20% · **HD** -1.89%
 
-## Biggest insider buys · filed 2026-11-30
+## Biggest insider buys · filed 2026-12-01
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **LOOP** Loop Industries, Inc. | GEYGAN JEFFREY RICHART | Director | $3.2B | 16,490,000 | $195.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/0001733547-26-000004-index.htm) |
-| **KYMR** Kymera Therapeutics, Inc. | BAKER BROS. ADVISORS LP, 667, L.P., Baker Bros. Advisors (GP) LLC, Baker Brothers Life Sciences LP, BAKER FELIX, BAKER JULIAN, BBA 860W S Fund, L.P., BBA 860W G Fund, L.P. | Director, 10% Owner | $625.0M | 4,156,414 | $150.37 | [Form 4](https://www.sec.gov/Archives/edgar/data/1551139/000119312526482201/0001193125-26-482201-index.htm) |
-| **ET** Energy Transfer LP | WARREN KELCY L | Director | $18.8M | 1,000,000 | $18.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/1276187/000119312526482256/0001193125-26-482256-index.htm) |
-| **HOOD** Robinhood Markets, Inc. | Malka Meyer | Director | $15.0M | 240,500 | $62.36 | [Form 4](https://www.sec.gov/Archives/edgar/data/1571355/000110465926132872/0001104659-26-132872-index.htm) |
-| **BH** Biglari Holdings Inc. | BIGLARI, SARDAR, BIGLARI CAPITAL CORP., LION FUND, L.P. | Chairman and CEO, Director, 10% Owner | $4.3M | 11,570 | $370.72 | [Form 4](https://www.sec.gov/Archives/edgar/data/1334429/000092189526003269/0000921895-26-003269-index.htm) |
-| **COHR** COHERENT CORP. | PAGLIUCA STEPHEN G | Director | $2.2M | 11,250 | $195.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/820318/000089914026001416/0000899140-26-001416-index.htm) |
-| **BORR** Borr Drilling Ltd | Troim Tor Olav | Director | $2.1M | 500,000 | $4.18 | [Form 4](https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $2.0M | 13,400 | $149.27 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000044/0001666120-26-000044-index.htm) |
-| **FIVN** Five9, Inc. | Mathradas Amit | Chief Executive Officer | $1.5M | 61,957 | $24.13 | [Form 4](https://www.sec.gov/Archives/edgar/data/1288847/000177068626000012/0001770686-26-000012-index.htm) |
-| **RELY** Remitly Global, Inc. | Gunningham Sebastian J | Chief Executive Officer, Director | $1.1M | 50,000 | $21.78 | [Form 4](https://www.sec.gov/Archives/edgar/data/1392259/000139225926000009/0001392259-26-000009-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $2.0M | 13,400 | $145.74 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/0001666120-26-000045-index.htm) |
+| **NAT** NORDIC AMERICAN TANKERS Ltd | Hansson Alexander | Director | $1.4M | 200,000 | $6.87 | [Form 4](https://www.sec.gov/Archives/edgar/data/2127731/000091957426008314/0000919574-26-008314-index.htm) |
+| **CHRN** ChronoScale Holdings Corp | Cummins Wes | Director | $994.2K | 100,000 | $9.94 | [Form 4](https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm) |
+| **UMAC** Unusual Machines, Inc. | Evans Allan Thomas | Chief Executive Officer, Director | $991.6K | 100,000 | $9.92 | [Form 4](https://www.sec.gov/Archives/edgar/data/1840143/000168316826009210/0001683168-26-009210-index.htm) |
+| **NLY** ANNALY CAPITAL MANAGEMENT INC | Wede Scott | Director | $875.0K | 50,000 | $17.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1043219/000199443626000005/0001994436-26-000005-index.htm) |
+| **PLBY** Playboy, Inc. | Docler Holding S.a r.l., Byborg Enterprises S.A., Million S.a r.l., Gattyan Gyorgy | Director, 10% Owner | $872.9K | 653,321 | $1.34 | [Form 4](https://www.sec.gov/Archives/edgar/data/2044291/000101297526001130/0001012975-26-001130-index.htm) |
+| **MXF** MEXICO FUND INC | Saba Capital Management, L.P. | 10% Owner | $822.3K | 40,094 | $20.51 | [Form 4](https://www.sec.gov/Archives/edgar/data/65433/000151028126000495/0001510281-26-000495-index.htm) |
+| **TMS** Teamshares Inc | Shiiba Kevin Rikio | Chief Technology Officer | $517.1K | 122,000 | $4.24 | [Form 4](https://www.sec.gov/Archives/edgar/data/2134151/000162828026076517/0001628280-26-076517-index.htm) |
+| **BKD** Brookdale Senior Living Inc. | FIORAVANTI MARK | Director | $460.8K | 50,000 | $9.22 | [Form 4](https://www.sec.gov/Archives/edgar/data/1332349/000133234926000078/0001332349-26-000078-index.htm) |
+| **CRML** Critical Metals Corp. | Sage Antony William Paul | Chief Executive Officer, Director | $391.2K | 134,907 | $2.90 | [Form 4](https://www.sec.gov/Archives/edgar/data/1951089/000121390026125461/0001213900-26-125461-index.htm) |
 
-## Biggest insider sales · filed 2026-11-30
+## Biggest insider sales · filed 2026-12-01
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **IHT** INNSUITES HOSPITALITY TRUST | WIRTH JAMES F | President & CEO, 10% Owner | $625.4M | 25,000 | $25,015.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/82473/000149315226054715/0001493152-26-054715-index.htm) |
-| **CTRI** Centuri Holdings, Inc. | ICAHN CARL C, ICAHN PARTNERS LP | 10% Owner | $55.8M | 2,544,653 | $21.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1981599/000153949726003130/0001539497-26-003130-index.htm) |
-| **APH** AMPHENOL CORP /DE/ | WALTER LUC | President, HES Division | $42.9M | 568,460 | $75.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/820313/000110465926132798/0001104659-26-132798-index.htm) |
-| **AAPL** Apple Inc. | Khan Sabih | COO | $38.8M | 110,000 | $352.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/0001140361-26-046128-index.htm) |
-| **ESTC** Elastic N.V. | Banon Shay | Chief Technology Officer, Director | $33.4M | 400,000 | $83.58 | [Form 4](https://www.sec.gov/Archives/edgar/data/1753445/000112329226001570/0001123292-26-001570-index.htm) |
+| **BLKB** BLACKBAUD INC | CLEARLAKE CAPITAL GROUP, L.P., Feliciano Jose Enrique, Eghbali Behdad | 10% Owner | $414.2M | 8,000,000 | $51.77 | [Form 4](https://www.sec.gov/Archives/edgar/data/1280058/000090514826005194/0000905148-26-005194-index.htm) |
+| **ANT** Anthropic, PBC | Rao Krishna | Chief Financial Officer | $75.2M | 830,000 | $90.60 | [Form 4](https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/0002158002-26-000003-index.htm) |
+| **ACT** Enact Holdings, Inc. | Genworth Holdings, Inc. | 10% Owner | $45.2M | 980,036 | $46.11 | [Form 4](https://www.sec.gov/Archives/edgar/data/1823529/000157298326000025/0001572983-26-000025-index.htm) |
+| **CDRE** Cadre Holdings, Inc. | KANDERS WARREN B | CEO AND CHAIRMAN, Director, 10% Owner | $43.1M | 1,417,039 | $30.40 | [Form 4](https://www.sec.gov/Archives/edgar/data/1860543/000110465926133457/0001104659-26-133457-index.htm) |
+| **BSY** BENTLEY SYSTEMS INC | BENTLEY GREGORY S | Executive Chair & President, Director, 10% Owner | $18.3M | 427,494 | $42.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1214661/000110465926133353/0001104659-26-133353-index.htm) |
 
-Full list: [`data/insider/2026/11/2026-11-30.md`](data/insider/2026/11/2026-11-30.md)
+Full list: [`data/insider/2026/12/2026-12-01.md`](data/insider/2026/12/2026-12-01.md)
 
 ## Latest weekly recap
 
