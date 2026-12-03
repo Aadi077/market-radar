@@ -2,48 +2,48 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-03
 
-## Market close · 2026-11-30
+## Market close · 2026-12-03
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 732.92 | +0.63% |
-| Nasdaq 100 (QQQ) | 658.15 | +1.10% |
-| Dow 30 (DIA) | 507.43 | -0.03% |
-| Russell 2000 (IWM) | 273.60 | -0.07% |
+| S&P 500 (SPY) | 739.18 | +0.04% |
+| Nasdaq 100 (QQQ) | 672.16 | +0.89% |
+| Dow 30 (DIA) | 511.73 | -0.17% |
+| Russell 2000 (IWM) | 276.71 | -0.09% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **GOOGL** +7.35% · **AVGO** +3.83% · **TSLA** +3.43% · **INTC** +3.14% · **ORCL** +3.09%  
-**Top large-cap decliners:** **ADBE** -3.56% · **CRM** -2.35% · **WMT** -2.33% · **PLTR** -2.20% · **HD** -1.89%
+**Top large-cap gainers:** **IBM** +8.71% · **CSCO** +7.51% · **AMD** +7.14% · **INTC** +4.23% · **AVGO** +1.09%  
+**Top large-cap decliners:** **CRM** -4.93% · **META** -2.91% · **ADBE** -2.24% · **BAC** -2.08% · **MSFT** -1.98%
 
-## Biggest insider buys · filed 2026-12-01
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $2.0M | 13,400 | $145.74 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000045/0001666120-26-000045-index.htm) |
-| **NAT** NORDIC AMERICAN TANKERS Ltd | Hansson Alexander | Director | $1.4M | 200,000 | $6.87 | [Form 4](https://www.sec.gov/Archives/edgar/data/2127731/000091957426008314/0000919574-26-008314-index.htm) |
-| **CHRN** ChronoScale Holdings Corp | Cummins Wes | Director | $994.2K | 100,000 | $9.94 | [Form 4](https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm) |
-| **UMAC** Unusual Machines, Inc. | Evans Allan Thomas | Chief Executive Officer, Director | $991.6K | 100,000 | $9.92 | [Form 4](https://www.sec.gov/Archives/edgar/data/1840143/000168316826009210/0001683168-26-009210-index.htm) |
-| **NLY** ANNALY CAPITAL MANAGEMENT INC | Wede Scott | Director | $875.0K | 50,000 | $17.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1043219/000199443626000005/0001994436-26-000005-index.htm) |
-| **PLBY** Playboy, Inc. | Docler Holding S.a r.l., Byborg Enterprises S.A., Million S.a r.l., Gattyan Gyorgy | Director, 10% Owner | $872.9K | 653,321 | $1.34 | [Form 4](https://www.sec.gov/Archives/edgar/data/2044291/000101297526001130/0001012975-26-001130-index.htm) |
-| **MXF** MEXICO FUND INC | Saba Capital Management, L.P. | 10% Owner | $822.3K | 40,094 | $20.51 | [Form 4](https://www.sec.gov/Archives/edgar/data/65433/000151028126000495/0001510281-26-000495-index.htm) |
-| **TMS** Teamshares Inc | Shiiba Kevin Rikio | Chief Technology Officer | $517.1K | 122,000 | $4.24 | [Form 4](https://www.sec.gov/Archives/edgar/data/2134151/000162828026076517/0001628280-26-076517-index.htm) |
-| **BKD** Brookdale Senior Living Inc. | FIORAVANTI MARK | Director | $460.8K | 50,000 | $9.22 | [Form 4](https://www.sec.gov/Archives/edgar/data/1332349/000133234926000078/0001332349-26-000078-index.htm) |
-| **CRML** Critical Metals Corp. | Sage Antony William Paul | Chief Executive Officer, Director | $391.2K | 134,907 | $2.90 | [Form 4](https://www.sec.gov/Archives/edgar/data/1951089/000121390026125461/0001213900-26-125461-index.htm) |
-
-## Biggest insider sales · filed 2026-12-01
+## Biggest insider buys · filed 2026-12-02
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **BLKB** BLACKBAUD INC | CLEARLAKE CAPITAL GROUP, L.P., Feliciano Jose Enrique, Eghbali Behdad | 10% Owner | $414.2M | 8,000,000 | $51.77 | [Form 4](https://www.sec.gov/Archives/edgar/data/1280058/000090514826005194/0000905148-26-005194-index.htm) |
-| **ANT** Anthropic, PBC | Rao Krishna | Chief Financial Officer | $75.2M | 830,000 | $90.60 | [Form 4](https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/0002158002-26-000003-index.htm) |
-| **ACT** Enact Holdings, Inc. | Genworth Holdings, Inc. | 10% Owner | $45.2M | 980,036 | $46.11 | [Form 4](https://www.sec.gov/Archives/edgar/data/1823529/000157298326000025/0001572983-26-000025-index.htm) |
-| **CDRE** Cadre Holdings, Inc. | KANDERS WARREN B | CEO AND CHAIRMAN, Director, 10% Owner | $43.1M | 1,417,039 | $30.40 | [Form 4](https://www.sec.gov/Archives/edgar/data/1860543/000110465926133457/0001104659-26-133457-index.htm) |
-| **BSY** BENTLEY SYSTEMS INC | BENTLEY GREGORY S | Executive Chair & President, Director, 10% Owner | $18.3M | 427,494 | $42.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1214661/000110465926133353/0001104659-26-133353-index.htm) |
+| John Hancock GA Senior Loan Trust | Manufacturers Life Reinsurance Ltd | 10% Owner | $38.0M | 2,343,602 | $16.21 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742951/000176549626000022/0001765496-26-000022-index.htm) |
+| John Hancock GA Senior Loan Trust | Manufacturers Life Insurance Co (Bermuda Branch) | 10% Owner | $22.0M | 1,356,822 | $16.21 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742951/000183368326000022/0001833683-26-000022-index.htm) |
+| John Hancock GA Mortgage Trust | Manulife (International) Ltd | 10% Owner | $10.0M | 556,945 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000176551826000008/0001765518-26-000008-index.htm) |
+| **LAKEX** Clearlake Private Markets Fund | Clearlake Capital RIC Management, LLC | 10% Owner | $9.9M | 990,000 | $10.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/2129582/000119312526485500/0001193125-26-485500-index.htm) |
+| **LRN** Stride, Inc. | Haggart Dylan G., Fivespan Partners, LP, Fivespan Partners GP, LLC | Director | $9.7M | 124,911 | $77.72 | [Form 4](https://www.sec.gov/Archives/edgar/data/2162829/000121390026126134/0001213900-26-126134-index.htm) |
+| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $4.4M | 169,460 | $25.90 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000498/0001510281-26-000498-index.htm) |
+| John Hancock GA Mortgage Trust | Manufacturers Life Reinsurance Ltd | 10% Owner | $2.0M | 111,389 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000176549626000023/0001765496-26-000023-index.htm) |
+| John Hancock GA Mortgage Trust | Manulife (Singapore) Pte. Ltd. | 10% Owner | $2.0M | 111,389 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000183747826000020/0001837478-26-000020-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.9M | 13,400 | $144.27 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000046/0001666120-26-000046-index.htm) |
+| **LAB** STANDARD BIOTOOLS INC. | Casdin Partners Master Fund, L.P., Casdin Eli, Casdin Capital, LLC, Casdin Partners GP, LLC, Casdin Private Growth Equity Fund II, L.P., Casdin Private Growth Equity Fund II GP, LLC, Casdin Private Growth Equity Fund, L.P., CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC | Director, 10% Owner | $1.3M | 60,000 | $22.13 | [Form 4](https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/0000919574-26-008336-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-01.md`](data/insider/2026/12/2026-12-01.md)
+## Biggest insider sales · filed 2026-12-02
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **KNTK** Kinetik Holdings Inc. | ISQ Global Fund II GP LLC, I Squared Capital, LLC, ISQ Holdings, LLC, Wahba Sadek, Bhandari Gautam | 10% Owner | $130.3M | 2,251,072 | $57.86 | [Form 4](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) |
+| **PANW** Palo Alto Networks Inc | GOETZ JAMES J | Director | $38.2M | 95,000 | $402.38 | [Form 4](https://www.sec.gov/Archives/edgar/data/1219231/000121923126000010/0001219231-26-000010-index.htm) |
+| **GILD** GILEAD SCIENCES, INC. | Dickinson Andrew D | Chief Financial Officer | $32.9M | 188,582 | $174.59 | [Form 4](https://www.sec.gov/Archives/edgar/data/1310204/000131020426000035/0001310204-26-000035-index.htm) |
+| **MSI** Motorola Solutions, Inc. | BROWN GREGORY Q | Chairman and CEO, Director | $21.7M | 40,000 | $543.31 | [Form 4](https://www.sec.gov/Archives/edgar/data/1201232/000120123226000031/0001201232-26-000031-index.htm) |
+| **WDAY** Workday, Inc. | DUFFIELD DAVID A | 10% Owner | $18.2M | 105,575 | $171.93 | [Form 4](https://www.sec.gov/Archives/edgar/data/938071/000093807126000069/0000938071-26-000069-index.htm) |
+
+Full list: [`data/insider/2026/12/2026-12-02.md`](data/insider/2026/12/2026-12-02.md)
 
 ## Latest weekly recap
 
