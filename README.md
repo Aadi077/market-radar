@@ -2,7 +2,7 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-04
 
 ## Market close · 2026-12-03
 
@@ -18,32 +18,32 @@ An automatically updated record of **insider trading** (SEC Form 4 open-market b
 **Top large-cap gainers:** **IBM** +8.71% · **CSCO** +7.51% · **AMD** +7.14% · **INTC** +4.23% · **AVGO** +1.09%  
 **Top large-cap decliners:** **CRM** -4.93% · **META** -2.91% · **ADBE** -2.24% · **BAC** -2.08% · **MSFT** -1.98%
 
-## Biggest insider buys · filed 2026-12-02
+## Biggest insider buys · filed 2026-12-03
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| John Hancock GA Senior Loan Trust | Manufacturers Life Reinsurance Ltd | 10% Owner | $38.0M | 2,343,602 | $16.21 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742951/000176549626000022/0001765496-26-000022-index.htm) |
-| John Hancock GA Senior Loan Trust | Manufacturers Life Insurance Co (Bermuda Branch) | 10% Owner | $22.0M | 1,356,822 | $16.21 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742951/000183368326000022/0001833683-26-000022-index.htm) |
-| John Hancock GA Mortgage Trust | Manulife (International) Ltd | 10% Owner | $10.0M | 556,945 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000176551826000008/0001765518-26-000008-index.htm) |
-| **LAKEX** Clearlake Private Markets Fund | Clearlake Capital RIC Management, LLC | 10% Owner | $9.9M | 990,000 | $10.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/2129582/000119312526485500/0001193125-26-485500-index.htm) |
-| **LRN** Stride, Inc. | Haggart Dylan G., Fivespan Partners, LP, Fivespan Partners GP, LLC | Director | $9.7M | 124,911 | $77.72 | [Form 4](https://www.sec.gov/Archives/edgar/data/2162829/000121390026126134/0001213900-26-126134-index.htm) |
-| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $4.4M | 169,460 | $25.90 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000498/0001510281-26-000498-index.htm) |
-| John Hancock GA Mortgage Trust | Manufacturers Life Reinsurance Ltd | 10% Owner | $2.0M | 111,389 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000176549626000023/0001765496-26-000023-index.htm) |
-| John Hancock GA Mortgage Trust | Manulife (Singapore) Pte. Ltd. | 10% Owner | $2.0M | 111,389 | $17.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1742952/000183747826000020/0001837478-26-000020-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.9M | 13,400 | $144.27 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000046/0001666120-26-000046-index.htm) |
-| **LAB** STANDARD BIOTOOLS INC. | Casdin Partners Master Fund, L.P., Casdin Eli, Casdin Capital, LLC, Casdin Partners GP, LLC, Casdin Private Growth Equity Fund II, L.P., Casdin Private Growth Equity Fund II GP, LLC, Casdin Private Growth Equity Fund, L.P., CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC | Director, 10% Owner | $1.3M | 60,000 | $22.13 | [Form 4](https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/0000919574-26-008336-index.htm) |
+| Hamilton Lane Credit Income Fund | HAMILTON LANE ADVISORS LLC | 10% Owner | $37.2M | 3,677,869 | $10.11 | [Form 4](https://www.sec.gov/Archives/edgar/data/1573767/000121390026126407/0001213900-26-126407-index.htm) |
+| **NTZ** NATUZZI S P A | NATUZZI PASQUALE | Director | $20.2M | 49,115,910 | $0.41 | [Form 4](https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm) |
+| Hamilton Lane Private Secondary Fund | HAMILTON LANE ADVISORS LLC | 10% Owner | $14.5M | 1,132,228 | $12.81 | [Form 4](https://www.sec.gov/Archives/edgar/data/1573767/000121390026126405/0001213900-26-126405-index.htm) |
+| Core University Living Real Estate Income Trust | SEI Core Property Fund, L.P. | 10% Owner | $10.0M | 980,584 | $10.20 | [Form 4](https://www.sec.gov/Archives/edgar/data/2119505/000139834426021179/0001398344-26-021179-index.htm) |
+| **JBS** JBS N.V. | Batista Joesley Mendonca | Director | $4.7M | 384,300 | $12.35 | [Form 4](https://www.sec.gov/Archives/edgar/data/1479205/000121390026126612/0001213900-26-126612-index.htm) |
+| **JBS** JBS N.V. | Batista Wesley Mendonca | Director | $4.7M | 384,300 | $12.35 | [Form 4](https://www.sec.gov/Archives/edgar/data/1479450/000121390026126614/0001213900-26-126614-index.htm) |
+| **FUN** Six Flags Entertainment Corporation/NEW | JAFFER REHAN | Director | $4.1M | 345,000 | $11.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/1364501/000199900126000127/0001999001-26-000127-index.htm) |
+| **ABTC** American Bitcoin Corp. | Mateen Justin | Director | $4.0M | 675,000 | $5.98 | [Form 4](https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm) |
+| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $2.9M | 112,286 | $25.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000505/0001510281-26-000505-index.htm) |
+| **FBDT** First Breach, Inc. | BASOLIS ELBERT G JR | Director | $2.0M | 2,000,000 | $1.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1243340/000121390026126592/0001213900-26-126592-index.htm) |
 
-## Biggest insider sales · filed 2026-12-02
+## Biggest insider sales · filed 2026-12-03
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **KNTK** Kinetik Holdings Inc. | ISQ Global Fund II GP LLC, I Squared Capital, LLC, ISQ Holdings, LLC, Wahba Sadek, Bhandari Gautam | 10% Owner | $130.3M | 2,251,072 | $57.86 | [Form 4](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) |
-| **PANW** Palo Alto Networks Inc | GOETZ JAMES J | Director | $38.2M | 95,000 | $402.38 | [Form 4](https://www.sec.gov/Archives/edgar/data/1219231/000121923126000010/0001219231-26-000010-index.htm) |
-| **GILD** GILEAD SCIENCES, INC. | Dickinson Andrew D | Chief Financial Officer | $32.9M | 188,582 | $174.59 | [Form 4](https://www.sec.gov/Archives/edgar/data/1310204/000131020426000035/0001310204-26-000035-index.htm) |
-| **MSI** Motorola Solutions, Inc. | BROWN GREGORY Q | Chairman and CEO, Director | $21.7M | 40,000 | $543.31 | [Form 4](https://www.sec.gov/Archives/edgar/data/1201232/000120123226000031/0001201232-26-000031-index.htm) |
-| **WDAY** Workday, Inc. | DUFFIELD DAVID A | 10% Owner | $18.2M | 105,575 | $171.93 | [Form 4](https://www.sec.gov/Archives/edgar/data/938071/000093807126000069/0000938071-26-000069-index.htm) |
+| **TALO** TALOS ENERGY INC. | Control Empresarial de Capitales S.A. de C.V. | 10% Owner | $53.2M | 3,338,271 | $15.93 | [Form 4](https://www.sec.gov/Archives/edgar/data/1273693/000114036126046838/0001140361-26-046838-index.htm) |
+| **ABNB** Airbnb, Inc. | Chesky Brian | CEO and Chairman, Director, 10% Owner | $44.2M | 242,310 | $182.59 | [Form 4](https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/0001193125-26-487451-index.htm) |
+| **ALAB** Astera Labs, Inc. | ALBA MANUEL | Director | $41.5M | 183,000 | $226.54 | [Form 4](https://www.sec.gov/Archives/edgar/data/1134727/000113472726000015/0001134727-26-000015-index.htm) |
+| **LTH** Life Time Group Holdings, Inc. | Akradi Bahram | FOUNDER & CEO, Director | $38.5M | 808,130 | $47.60 | [Form 4](https://www.sec.gov/Archives/edgar/data/1295679/000129567926000029/0001295679-26-000029-index.htm) |
+| **EL** ESTEE LAUDER COMPANIES INC | FRIBOURG PAUL J | Director | $32.9M | 279,672 | $117.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1001250/000107093826000033/0001070938-26-000033-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-02.md`](data/insider/2026/12/2026-12-02.md)
+Full list: [`data/insider/2026/12/2026-12-03.md`](data/insider/2026/12/2026-12-03.md)
 
 ## Latest weekly recap
 
