@@ -2,48 +2,48 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-08
 
-## Market close · 2026-12-04
+## Market close · 2026-12-07
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 728.08 | -1.50% |
-| Nasdaq 100 (QQQ) | 654.41 | -2.64% |
-| Dow 30 (DIA) | 507.56 | -0.81% |
-| Russell 2000 (IWM) | 275.80 | -0.33% |
+| S&P 500 (SPY) | 721.14 | -0.95% |
+| Nasdaq 100 (QQQ) | 644.16 | -1.57% |
+| Dow 30 (DIA) | 504.42 | -0.62% |
+| Russell 2000 (IWM) | 271.44 | -1.58% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **LLY** +2.38% · **TMO** +1.64% · **JNJ** +1.48% · **ABBV** +1.38% · **MCD** +1.30%  
-**Top large-cap decliners:** **ORCL** -9.44% · **AMD** -8.01% · **AVGO** -7.82% · **NVDA** -7.81% · **INTC** -7.22%
+**Top large-cap gainers:** **META** +3.98% · **DIS** +2.24% · **MSFT** +1.90% · **NFLX** +1.72% · **CSCO** +1.08%  
+**Top large-cap decliners:** **TSLA** -10.36% · **NVDA** -5.72% · **AMD** -4.98% · **INTC** -4.91% · **ORCL** -2.79%
 
-## Biggest insider buys · filed 2026-12-03
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| Hamilton Lane Credit Income Fund | HAMILTON LANE ADVISORS LLC | 10% Owner | $37.2M | 3,677,869 | $10.11 | [Form 4](https://www.sec.gov/Archives/edgar/data/1573767/000121390026126407/0001213900-26-126407-index.htm) |
-| **NTZ** NATUZZI S P A | NATUZZI PASQUALE | Director | $20.2M | 49,115,910 | $0.41 | [Form 4](https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm) |
-| Hamilton Lane Private Secondary Fund | HAMILTON LANE ADVISORS LLC | 10% Owner | $14.5M | 1,132,228 | $12.81 | [Form 4](https://www.sec.gov/Archives/edgar/data/1573767/000121390026126405/0001213900-26-126405-index.htm) |
-| Core University Living Real Estate Income Trust | SEI Core Property Fund, L.P. | 10% Owner | $10.0M | 980,584 | $10.20 | [Form 4](https://www.sec.gov/Archives/edgar/data/2119505/000139834426021179/0001398344-26-021179-index.htm) |
-| **JBS** JBS N.V. | Batista Joesley Mendonca | Director | $4.7M | 384,300 | $12.35 | [Form 4](https://www.sec.gov/Archives/edgar/data/1479205/000121390026126612/0001213900-26-126612-index.htm) |
-| **JBS** JBS N.V. | Batista Wesley Mendonca | Director | $4.7M | 384,300 | $12.35 | [Form 4](https://www.sec.gov/Archives/edgar/data/1479450/000121390026126614/0001213900-26-126614-index.htm) |
-| **FUN** Six Flags Entertainment Corporation/NEW | JAFFER REHAN | Director | $4.1M | 345,000 | $11.82 | [Form 4](https://www.sec.gov/Archives/edgar/data/1364501/000199900126000127/0001999001-26-000127-index.htm) |
-| **ABTC** American Bitcoin Corp. | Mateen Justin | Director | $4.0M | 675,000 | $5.98 | [Form 4](https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm) |
-| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $2.9M | 112,286 | $25.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000505/0001510281-26-000505-index.htm) |
-| **FBDT** First Breach, Inc. | BASOLIS ELBERT G JR | Director | $2.0M | 2,000,000 | $1.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1243340/000121390026126592/0001213900-26-126592-index.htm) |
-
-## Biggest insider sales · filed 2026-12-03
+## Biggest insider buys · filed 2026-12-04
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **TALO** TALOS ENERGY INC. | Control Empresarial de Capitales S.A. de C.V. | 10% Owner | $53.2M | 3,338,271 | $15.93 | [Form 4](https://www.sec.gov/Archives/edgar/data/1273693/000114036126046838/0001140361-26-046838-index.htm) |
-| **ABNB** Airbnb, Inc. | Chesky Brian | CEO and Chairman, Director, 10% Owner | $44.2M | 242,310 | $182.59 | [Form 4](https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/0001193125-26-487451-index.htm) |
-| **ALAB** Astera Labs, Inc. | ALBA MANUEL | Director | $41.5M | 183,000 | $226.54 | [Form 4](https://www.sec.gov/Archives/edgar/data/1134727/000113472726000015/0001134727-26-000015-index.htm) |
-| **LTH** Life Time Group Holdings, Inc. | Akradi Bahram | FOUNDER & CEO, Director | $38.5M | 808,130 | $47.60 | [Form 4](https://www.sec.gov/Archives/edgar/data/1295679/000129567926000029/0001295679-26-000029-index.htm) |
-| **EL** ESTEE LAUDER COMPANIES INC | FRIBOURG PAUL J | Director | $32.9M | 279,672 | $117.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1001250/000107093826000033/0001070938-26-000033-index.htm) |
+| Keenova Therapeutics plc | GOLDENTREE ASSET MANAGEMENT LP, GoldenTree Asset Management LLC, Tananbaum Steven A. | 10% Owner | $46.2M | 545,000 | $84.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1278951/000149315226055418/0001493152-26-055418-index.htm) |
+| **LOMA** Loma Negra Compania Industrial Argentina Sociedad Anonima | Mindlin Marcos Marcelo | Director | $31.4M | 346 | $90,892.23 | [Form 4](https://www.sec.gov/Archives/edgar/data/1711375/000202293626000021/0002022936-26-000021-index.htm) |
+| **CTEV** Claritev Corp | ARES MANAGEMENT LLC, ASOF Investment Management LLC, Ares Management Holdings L.P., Ares Holdco LLC, Ares Management Corp, Ares Voting LLC, Ares Management GP LLC, Ares Partners Holdco LLC | 10% Owner | $4.1M | 200,000 | $20.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1259313/000110465926134821/0001104659-26-134821-index.htm) |
+| **CTEV** Claritev Corp | ARES MANAGEMENT LLC, ASOF II Holdings I, L.P., ASOF II A (DE) Holdings I, L.P., ASOF III Holdings I LP | 10% Owner | $4.1M | 200,000 | $20.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1259313/000110465926134824/0001104659-26-134824-index.htm) |
+| **DXYZ** Destiny Tech100 Inc. | Saba Capital Management, L.P. | 10% Owner | $3.5M | 133,535 | $26.25 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm) |
+| **SFUNY** Fang Holdings Ltd | Mo Tianquan | Director | $2.8M | 4,608,297 | $0.61 | [Form 4](https://www.sec.gov/Archives/edgar/data/1294404/000110465926134888/0001104659-26-134888-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.9M | 13,400 | $139.85 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000048/0001666120-26-000048-index.htm) |
+| **FUN** Six Flags Entertainment Corporation/NEW | JAFFER REHAN | Director | $1.8M | 155,000 | $11.88 | [Form 4](https://www.sec.gov/Archives/edgar/data/1364501/000199900126000129/0001999001-26-000129-index.htm) |
+| **PLBY** Playboy, Inc. | Docler Holding S.a r.l., Byborg Enterprises S.A., Million S.a r.l., Gattyan Gyorgy | Director, 10% Owner | $1.6M | 1,233,000 | $1.30 | [Form 4](https://www.sec.gov/Archives/edgar/data/2044291/000101297526001142/0001012975-26-001142-index.htm) |
+| **XRN** Chiron Real Estate Inc. | Fitzgerald Charles | Director | $1.3M | 40,125 | $32.51 | [Form 4](https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-03.md`](data/insider/2026/12/2026-12-03.md)
+## Biggest insider sales · filed 2026-12-04
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **RKT** Rocket Companies, Inc. | Gilbert Jennifer L. | 10% Owner | $600.0M | 40,000,000 | $15.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm) |
+| **LFST** LifeStance Health Group, Inc. | TPG GP A, LLC, COULTER JAMES G, WINKELRIED JON |  | $589.3M | 42,458,592 | $13.88 | [Form 4](https://www.sec.gov/Archives/edgar/data/1099776/000199937126027056/0001999371-26-027056-index.htm) |
+| **MRNA** Moderna, Inc. | Hoge Stephen | President | $220.2M | 917,431 | $239.98 | [Form 4](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) |
+| **REF** Reformation Inc. | Refo SCSp, P6 GP Sarl, Permira VI L.P.1, Permira VI G.P. Ltd | 10% Owner | $123.8M | 7,200,000 | $17.19 | [Form 4](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) |
+| **NP** Neptune Insurance Holdings Inc. | BSIV Hold 101, LP, BSIV Hold 101 GP, LLC, Bregal Sagemount IV General Partner Jersey Ltd, Bregal Sagemount Management LP, Yoon Gene | 10% Owner | $114.0M | 4,410,519 | $25.85 | [Form 4](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) |
+
+Full list: [`data/insider/2026/12/2026-12-04.md`](data/insider/2026/12/2026-12-04.md)
 
 ## Latest weekly recap
 
