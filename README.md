@@ -2,21 +2,21 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-09
 
-## Market close · 2026-12-07
+## Market close · 2026-12-08
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 721.14 | -0.95% |
-| Nasdaq 100 (QQQ) | 644.16 | -1.57% |
-| Dow 30 (DIA) | 504.42 | -0.62% |
-| Russell 2000 (IWM) | 271.44 | -1.58% |
+| S&P 500 (SPY) | 724.36 | +0.45% |
+| Nasdaq 100 (QQQ) | 649.73 | +0.86% |
+| Dow 30 (DIA) | 507.52 | +0.61% |
+| Russell 2000 (IWM) | 270.49 | -0.35% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **META** +3.98% · **DIS** +2.24% · **MSFT** +1.90% · **NFLX** +1.72% · **CSCO** +1.08%  
-**Top large-cap decliners:** **TSLA** -10.36% · **NVDA** -5.72% · **AMD** -4.98% · **INTC** -4.91% · **ORCL** -2.79%
+**Top large-cap gainers:** **IBM** +6.76% · **CSCO** +5.76% · **MSFT** +3.99% · **PLTR** +3.86% · **ADBE** +2.64%  
+**Top large-cap decliners:** **AMD** -2.27% · **GOOGL** -1.11% · **HD** -1.07% · **JPM** -1.03% · **COST** -0.99%
 
 ## Biggest insider buys · filed 2026-12-04
 
