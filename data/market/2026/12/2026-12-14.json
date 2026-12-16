@@ -1,0 +1,280 @@
+{
+ "session": "2026-12-14",
+ "quotes": {
+  "SPY": {
+   "close": 697.43,
+   "prev_close": 705.29,
+   "change_pct": -1.11
+  },
+  "QQQ": {
+   "close": 631.8,
+   "prev_close": 640.57,
+   "change_pct": -1.37
+  },
+  "DIA": {
+   "close": 485.31,
+   "prev_close": 490.21,
+   "change_pct": -1.0
+  },
+  "IWM": {
+   "close": 260.92,
+   "prev_close": 263.25,
+   "change_pct": -0.89
+  },
+  "XLK": {
+   "close": 153.19,
+   "prev_close": 156.07,
+   "change_pct": -1.85
+  },
+  "XLC": {
+   "close": 108.85,
+   "prev_close": 110.98,
+   "change_pct": -1.92
+  },
+  "XLY": {
+   "close": 115.43,
+   "prev_close": 115.27,
+   "change_pct": 0.14
+  },
+  "XLF": {
+   "close": 53.66,
+   "prev_close": 54.31,
+   "change_pct": -1.2
+  },
+  "XLV": {
+   "close": 178.4,
+   "prev_close": 179.46,
+   "change_pct": -0.59
+  },
+  "XLI": {
+   "close": 162.15,
+   "prev_close": 163.53,
+   "change_pct": -0.84
+  },
+  "XLE": {
+   "close": 58.28,
+   "prev_close": 58.82,
+   "change_pct": -0.92
+  },
+  "XLP": {
+   "close": 89.05,
+   "prev_close": 89.28,
+   "change_pct": -0.26
+  },
+  "XLB": {
+   "close": 49.1,
+   "prev_close": 49.86,
+   "change_pct": -1.52
+  },
+  "XLU": {
+   "close": 42.15,
+   "prev_close": 41.81,
+   "change_pct": 0.81
+  },
+  "XLRE": {
+   "close": 43.54,
+   "prev_close": 43.57,
+   "change_pct": -0.07
+  },
+  "AAPL": {
+   "close": 332.67,
+   "prev_close": 338.65,
+   "change_pct": -1.77
+  },
+  "MSFT": {
+   "close": 428.19,
+   "prev_close": 439.91,
+   "change_pct": -2.66
+  },
+  "NVDA": {
+   "close": 123.62,
+   "prev_close": 127.53,
+   "change_pct": -3.07
+  },
+  "GOOGL": {
+   "close": 266.59,
+   "prev_close": 268.85,
+   "change_pct": -0.84
+  },
+  "AMZN": {
+   "close": 253.28,
+   "prev_close": 252.39,
+   "change_pct": 0.35
+  },
+  "META": {
+   "close": 659.14,
+   "prev_close": 687.34,
+   "change_pct": -4.1
+  },
+  "AVGO": {
+   "close": 348.12,
+   "prev_close": 350.8,
+   "change_pct": -0.76
+  },
+  "TSLA": {
+   "close": 362.57,
+   "prev_close": 349.17,
+   "change_pct": 3.84
+  },
+  "BRK-B": {
+   "close": 561.38,
+   "prev_close": 560.72,
+   "change_pct": 0.12
+  },
+  "JPM": {
+   "close": 294.09,
+   "prev_close": 302.9,
+   "change_pct": -2.91
+  },
+  "LLY": {
+   "close": 1363.35,
+   "prev_close": 1374.86,
+   "change_pct": -0.84
+  },
+  "V": {
+   "close": 428.69,
+   "prev_close": 429.4,
+   "change_pct": -0.17
+  },
+  "UNH": {
+   "close": 339.82,
+   "prev_close": 341.69,
+   "change_pct": -0.55
+  },
+  "XOM": {
+   "close": 151.23,
+   "prev_close": 152.54,
+   "change_pct": -0.86
+  },
+  "MA": {
+   "close": 656.65,
+   "prev_close": 661.33,
+   "change_pct": -0.71
+  },
+  "COST": {
+   "close": 1036.56,
+   "prev_close": 1048.88,
+   "change_pct": -1.17
+  },
+  "HD": {
+   "close": 339.63,
+   "prev_close": 346.02,
+   "change_pct": -1.85
+  },
+  "PG": {
+   "close": 172.72,
+   "prev_close": 173.06,
+   "change_pct": -0.2
+  },
+  "JNJ": {
+   "close": 259.54,
+   "prev_close": 258.48,
+   "change_pct": 0.41
+  },
+  "WMT": {
+   "close": 122.6,
+   "prev_close": 124.17,
+   "change_pct": -1.26
+  },
+  "NFLX": {
+   "close": 59.41,
+   "prev_close": 61.89,
+   "change_pct": -4.01
+  },
+  "ORCL": {
+   "close": 98.6,
+   "prev_close": 97.18,
+   "change_pct": 1.46
+  },
+  "BAC": {
+   "close": 44.26,
+   "prev_close": 45.33,
+   "change_pct": -2.36
+  },
+  "ABBV": {
+   "close": 286.58,
+   "prev_close": 290.78,
+   "change_pct": -1.44
+  },
+  "CRM": {
+   "close": 164.5,
+   "prev_close": 164.55,
+   "change_pct": -0.03
+  },
+  "AMD": {
+   "close": 408.5,
+   "prev_close": 420.28,
+   "change_pct": -2.8
+  },
+  "KO": {
+   "close": 93.43,
+   "prev_close": 94.18,
+   "change_pct": -0.8
+  },
+  "CVX": {
+   "close": 196.88,
+   "prev_close": 198.47,
+   "change_pct": -0.8
+  },
+  "MRK": {
+   "close": 138.99,
+   "prev_close": 139.17,
+   "change_pct": -0.13
+  },
+  "PEP": {
+   "close": 138.81,
+   "prev_close": 133.97,
+   "change_pct": 3.61
+  },
+  "ADBE": {
+   "close": 204.93,
+   "prev_close": 207.89,
+   "change_pct": -1.42
+  },
+  "TMO": {
+   "close": 672.39,
+   "prev_close": 671.34,
+   "change_pct": 0.16
+  },
+  "CSCO": {
+   "close": 119.01,
+   "prev_close": 117.58,
+   "change_pct": 1.22
+  },
+  "MCD": {
+   "close": 287.52,
+   "prev_close": 283.78,
+   "change_pct": 1.32
+  },
+  "WFC": {
+   "close": 73.94,
+   "prev_close": 75.61,
+   "change_pct": -2.21
+  },
+  "PLTR": {
+   "close": 175.89,
+   "prev_close": 179.83,
+   "change_pct": -2.19
+  },
+  "IBM": {
+   "close": 270.75,
+   "prev_close": 275.3,
+   "change_pct": -1.65
+  },
+  "GE": {
+   "close": 338.4,
+   "prev_close": 346.19,
+   "change_pct": -2.25
+  },
+  "INTC": {
+   "close": 51.86,
+   "prev_close": 54.65,
+   "change_pct": -5.11
+  },
+  "DIS": {
+   "close": 132.21,
+   "prev_close": 131.7,
+   "change_pct": 0.39
+  }
+ }
+}
