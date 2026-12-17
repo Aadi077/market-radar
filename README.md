@@ -4,19 +4,19 @@ An automatically updated record of **insider trading** (SEC Form 4 open-market b
 
 **Last updated:** 2026-12-16
 
-## Market close · 2026-12-14
+## Market close · 2026-12-16
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 697.43 | -1.11% |
-| Nasdaq 100 (QQQ) | 631.80 | -1.37% |
-| Dow 30 (DIA) | 485.31 | -1.00% |
-| Russell 2000 (IWM) | 260.92 | -0.89% |
+| S&P 500 (SPY) | 696.15 | +1.10% |
+| Nasdaq 100 (QQQ) | 638.94 | +1.98% |
+| Dow 30 (DIA) | 479.43 | +0.39% |
+| Russell 2000 (IWM) | 258.54 | +0.77% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **TSLA** +3.84% · **PEP** +3.61% · **ORCL** +1.46% · **MCD** +1.32% · **CSCO** +1.22%  
-**Top large-cap decliners:** **INTC** -5.11% · **META** -4.10% · **NFLX** -4.01% · **NVDA** -3.07% · **JPM** -2.91%
+**Top large-cap gainers:** **AMD** +9.30% · **TMO** +5.40% · **INTC** +4.54% · **ORCL** +3.79% · **NVDA** +3.41%  
+**Top large-cap decliners:** **GE** -2.72% · **CRM** -2.69% · **DIS** -2.68% · **MCD** -1.31% · **MRK** -1.23%
 
 ## Biggest insider buys · filed 2026-12-15
 
