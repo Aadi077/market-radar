@@ -2,7 +2,7 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-16
+**Last updated:** 2026-12-17
 
 ## Market close · 2026-12-16
 
@@ -18,32 +18,32 @@ An automatically updated record of **insider trading** (SEC Form 4 open-market b
 **Top large-cap gainers:** **AMD** +9.30% · **TMO** +5.40% · **INTC** +4.54% · **ORCL** +3.79% · **NVDA** +3.41%  
 **Top large-cap decliners:** **GE** -2.72% · **CRM** -2.69% · **DIS** -2.68% · **MCD** -1.31% · **MRK** -1.23%
 
-## Biggest insider buys · filed 2026-12-15
+## Biggest insider buys · filed 2026-12-16
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **FLG** FLAGSTAR BANK, NATIONAL ASSOCIATION | Liberty 77 Capital L.P., Liberty Strategic Capital (CEN) Holdings, LLC, Liberty 77 Capital Partners L.P., Liberty Capital L.L.C., STM Partners LLC, MNUCHIN STEVEN T | Director, 10% Owner | $50.1M | 5,450,000 | $9.19 | [Form 4](https://www.sec.gov/Archives/edgar/data/910073/000095014226003295/0000950142-26-003295-index.htm) |
-| **PROK** PROKIDNEY CORP. | Legorreta Pablo G. | Director, 10% Owner | $28.7M | 24,364,405 | $1.18 | [Form 4](https://www.sec.gov/Archives/edgar/data/1507678/000119312526497465/0001193125-26-497465-index.htm) |
-| **HOOD** Robinhood Markets, Inc. | Malka Meyer | Director | $14.9M | 222,000 | $67.31 | [Form 4](https://www.sec.gov/Archives/edgar/data/1571355/000110465926137350/0001104659-26-137350-index.htm) |
-| **PROK** PROKIDNEY CORP. | Control Empresarial de Capitales S.A. de C.V. | 10% Owner | $10.0M | 8,474,576 | $1.18 | [Form 4](https://www.sec.gov/Archives/edgar/data/1273693/000114036126048197/0001140361-26-048197-index.htm) |
-| **BH** Biglari Holdings Inc. | BIGLARI, SARDAR, BIGLARI CAPITAL CORP., LION FUND, L.P. | Chairman and CEO, Director, 10% Owner | $4.0M | 2,000 | $1,991.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1334429/000092189526003344/0000921895-26-003344-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $125.93 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000055/0001666120-26-000055-index.htm) |
-| **TFIN** Triumph Financial, Inc. | Sepulveda Carlos M | Director | $1.5M | 30,000 | $49.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1405703/000162828026079293/0001628280-26-079293-index.htm) |
-| **NMM** Navios Maritime Partners L.P. | Frangou Angeliki | See Remarks, Director, 10% Owner | $1.5M | 17,082 | $85.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1310495/000119312526498098/0001193125-26-498098-index.htm) |
-| **NASDAQ:SVC** Service Properties Trust | PORTNOY ADAM D. | Director | $1.1M | 200,000 | $5.29 | [Form 4](https://www.sec.gov/Archives/edgar/data/1273871/000110465926137466/0001104659-26-137466-index.htm) |
-| **GEV** GE Vernova Inc. | ANGEL STEPHEN F | Director | $1.0M | 1,500 | $695.40 | [Form 4](https://www.sec.gov/Archives/edgar/data/1190775/000162828026079346/0001628280-26-079346-index.htm) |
+| **RBCAA** REPUBLIC BANCORP INC /KY/ | TRAGER STEVE | EXECUTIVE CHAIR & CEO, Director, 10% Owner | $46.3M | 595,852 | $77.78 | [Form 4](https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm) |
+| Keenova Therapeutics plc | GOLDENTREE ASSET MANAGEMENT LP, GoldenTree Asset Management LLC, Tananbaum Steven A. | 10% Owner | $15.2M | 175,000 | $86.63 | [Form 4](https://www.sec.gov/Archives/edgar/data/1278951/000149315226057040/0001493152-26-057040-index.htm) |
+| **BRSL** Brightstar Lottery PLC | Drago Enrico | Director | $3.9M | 450,000 | $8.76 | [Form 4](https://www.sec.gov/Archives/edgar/data/1619762/000161976226000087/0001619762-26-000087-index.htm) |
+| **GF** NEW GERMANY FUND INC | Saba Capital Management, L.P. | 10% Owner | $3.3M | 343,732 | $9.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/858706/000151028126000546/0001510281-26-000546-index.htm) |
+| **LOBO** LOBO TECHNOLOGIES LTD. | Xu Huajian | CEO/Chairman, Director, 10% Owner | $2.2M | 5,000,000 | $0.44 | [Form 4](https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm) |
+| **SIF** SIFCO INDUSTRIES INC | Topline Capital Management, LLC, McBirney Collin |  | $2.1M | 114,362 | $18.42 | [Form 4](https://www.sec.gov/Archives/edgar/data/1792547/000179254926000041/0001792549-26-000041-index.htm) |
+| **SIF** SIFCO INDUSTRIES INC | Topline Capital Partners, LP | 10% Owner | $2.1M | 114,362 | $18.42 | [Form 4](https://www.sec.gov/Archives/edgar/data/90168/000175407426000004/0001754074-26-000004-index.htm) |
+| **TMC** TMC the metals Co Inc. | Hess Michael Bernard | Director | $1.9M | 1,000,000 | $1.89 | [Form 4](https://www.sec.gov/Archives/edgar/data/2077938/000162828026079828/0001628280-26-079828-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $123.73 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000056/0001666120-26-000056-index.htm) |
+| **NMM** Navios Maritime Partners L.P. | Frangou Angeliki | See Remarks, Director, 10% Owner | $1.2M | 13,868 | $83.44 | [Form 4](https://www.sec.gov/Archives/edgar/data/1310495/000119312526500151/0001193125-26-500151-index.htm) |
 
-## Biggest insider sales · filed 2026-12-15
+## Biggest insider sales · filed 2026-12-16
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **PI** IMPINJ INC | SYLEBRA CAPITAL LLC | Director | $15.0M | 77,999 | $191.97 | [Form 4](https://www.sec.gov/Archives/edgar/data/1114995/000200307426000020/0002003074-26-000020-index.htm) |
-| **TDW** TIDEWATER INC | ROBOTTI ROBERT | Director | $13.3M | 197,069 | $67.44 | [Form 4](https://www.sec.gov/Archives/edgar/data/1105838/000110583826000011/0001105838-26-000011-index.htm) |
-| **AXTI** AXT INC | YOUNG MORRIS S | CEO, Director | $8.0M | 227,429 | $35.38 | [Form 4](https://www.sec.gov/Archives/edgar/data/1051627/000143774926039958/0001437749-26-039958-index.htm) |
-| **VMRK** VIVMARK RESIDENTIAL | NEITHERCUT DAVID J | Director | $6.7M | 100,000 | $66.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/1219726/000090610726000091/0000906107-26-000091-index.htm) |
-| **RBLX** Roblox Corp | Baszucki David | President & CEO, Director, 10% Owner | $4.9M | 66,896 | $73.10 | [Form 4](https://www.sec.gov/Archives/edgar/data/1834991/000131509826000231/0001315098-26-000231-index.htm) |
+| **BIO BIO.B** BIO-RAD LABORATORIES, INC. | SCHWARTZ NORMAN D | Chairman & CEO, Director, 10% Owner | $319.2M | 940,000 | $339.62 | [Form 4](https://www.sec.gov/Archives/edgar/data/12208/000094080526000008/0000940805-26-000008-index.htm) |
+| **AVGO** Broadcom Inc. | SAMUELI HENRY | Director | $225.0M | 631,624 | $356.23 | [Form 4](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) |
+| **U** Unity Software Inc. | SLTA IV (GP), L.L.C., Silver Lake Partners IV, L.P., Silver Lake Technology Investors IV (Delaware II), L.P., SLP Union Aggregator, L.P., SLP Union GP, L.L.C., Silver Lake Technology Associates IV, L.P., Silver Lake Group, L.L.C., Durban Egon | Director | $207.0M | 4,000,000 | $51.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1651403/000119312526499465/0001193125-26-499465-index.htm) |
+| **TPC** TUTOR PERINI CORP | TUTOR RONALD N | Director | $93.5M | 1,000,000 | $93.49 | [Form 4](https://www.sec.gov/Archives/edgar/data/77543/000007754326000239/0000077543-26-000239-index.htm) |
+| **RCUS** Arcus Biosciences, Inc. | GILEAD SCIENCES, INC. | 10% Owner | $86.0M | 5,896,226 | $14.59 | [Form 4](https://www.sec.gov/Archives/edgar/data/1724521/000112329226001696/0001123292-26-001696-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-15.md`](data/insider/2026/12/2026-12-15.md)
+Full list: [`data/insider/2026/12/2026-12-16.md`](data/insider/2026/12/2026-12-16.md)
 
 ## Latest weekly recap
 
