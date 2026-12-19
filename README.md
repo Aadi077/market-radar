@@ -1,6 +1,6 @@
 # 📊 Market Radar
 
-An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.
+An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.
 
 **Last updated:** 2026-12-18
 
@@ -47,14 +47,15 @@ Full list: [`data/insider/2026/12/2026-12-17.md`](data/insider/2026/12/2026-12-1
 
 ## Latest weekly recap
 
-[2026-W46](data/weekly/2026-W46.md)
+[2026-W50](data/weekly/2026-W50.md)
 
 ## How it works
 
-- [`scripts/update.py`](scripts/update.py) (Python stdlib only) runs every weekday via [`.github/workflows/daily.yml`](.github/workflows/daily.yml).
+- [`scripts/update.py`](scripts/update.py) (Python stdlib only) runs via [`.github/workflows/daily.yml`](.github/workflows/daily.yml) on four or five days a week; [`scripts/schedule.py`](scripts/schedule.py) picks the days off from the ISO week number.
+- Every stage backfills: a missed day is collected by the next run that sees the gap.
 - **Insider trades:** reads SEC EDGAR's daily index, parses every Form 4, and keeps open-market purchases (code `P`) and sales (code `S`).
 - **Market:** closing prices for major index ETFs, the 11 S&P sector ETFs, and 40 large-cap stocks.
-- **Weekly recap:** every Monday, covering the week just ended, including cluster buys (multiple insiders buying the same company).
+- **Weekly recap:** one per completed week, including cluster buys (multiple insiders buying the same company).
 - Raw JSON lives in [`data/`](data) for anyone who wants to analyze it.
 
 _Informational only, not investment advice. Data: SEC EDGAR (Form 4) and Yahoo Finance; may contain errors or delays._
