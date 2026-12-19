@@ -293,31 +293,44 @@ def update_market(now):
     if "SPY" not in bars:
         raise RuntimeError("market: no SPY data from Yahoo Finance")
 
-    session = bars["SPY"][-1][0]
-    if session == now.date() and (now.hour, now.minute) < (16, 30):
-        print("market: today's session hasn't closed yet; skipping")
-        return None
-    if market_path(session).exists():
-        print(f"market: {session} already recorded")
+    sessions = [d for d, _ in bars["SPY"]]
+    if sessions and sessions[-1] == now.date() and (now.hour, now.minute) < (16, 30):
+        sessions.pop()  # today's session is still open
+    # Record every closed session still missing, not just the newest: a run that lands
+    # before the close (GitHub delays scheduled jobs for hours) would otherwise lose a day.
+    missing = [s for s in sessions if not market_path(s).exists()]
+    if not missing:
+        print("market: nothing new to record")
         return None
 
-    quotes = {}
-    for symbol, b in bars.items():
-        closes = dict(b)
-        prior = [d for d, _ in b if d < session]
-        if session in closes and prior:
-            prev = closes[prior[-1]]
-            quotes[symbol] = {"close": round(closes[session], 2), "prev_close": round(prev, 2),
-                              "change_pct": round((closes[session] / prev - 1) * 100, 2)}
+    written, last_quotes = [], None
+    for session in missing:
+        quotes = {}
+        for symbol, b in bars.items():
+            closes = dict(b)
+            prior = [d for d, _ in b if d < session]
+            if session in closes and prior:
+                prev = closes[prior[-1]]
+                quotes[symbol] = {"close": round(closes[session], 2), "prev_close": round(prev, 2),
+                                  "change_pct": round((closes[session] / prev - 1) * 100, 2)}
+        if "SPY" not in quotes:
+            continue
+        path = market_path(session)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"session": str(session), "quotes": quotes}, indent=1) + "\n")
+        written.append(path)
+        last_quotes = quotes
+        print(f"market: recorded {session} ({len(quotes)} symbols)")
 
-    path = market_path(session)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps({"session": str(session), "quotes": quotes}, indent=1) + "\n")
+    if not written:
+        return None
+    newest = missing[len(written) - 1] if len(written) == len(missing) else sessions[-1]
     CHARTS.mkdir(exist_ok=True)
-    sectors = {SECTORS[s]: q["change_pct"] for s, q in quotes.items() if s in SECTORS}
-    (CHARTS / "sectors-daily.svg").write_text(bar_chart(f"Sector performance · {session}", sectors))
-    print(f"market: recorded {session} ({len(quotes)} symbols)")
-    return [path, CHARTS / "sectors-daily.svg"], f"market: closing snapshot for {session}"
+    chart = CHARTS / "sectors-daily.svg"
+    chart.write_text(bar_chart(f"Sector performance · {newest}",
+                               {SECTORS[s]: q["change_pct"] for s, q in last_quotes.items() if s in SECTORS}))
+    label = str(newest) if len(written) == 1 else f"{missing[0]} to {newest}"
+    return [*written, chart], f"market: closing snapshot for {label}"
 
 
 def bar_chart(title, values):
@@ -355,10 +368,22 @@ def load_json(path):
     return json.loads(path.read_text()) if path.exists() else None
 
 
-def update_weekly(today):
-    if today.weekday() != 0:  # Mondays, recapping the week that just ended
-        return None
-    week_days = [today - timedelta(days=7 - i) for i in range(5)]  # Mon..Fri
+def update_weekly(today, weeks_back=8):
+    """Write a recap for any completed week in the window that is still missing.
+
+    Deliberately not tied to one weekday: scheduled runs get delayed and rest days
+    move around, so a recap is written by whichever run notices it is absent.
+    """
+    this_monday = today - timedelta(days=today.weekday())
+    updates = []
+    for n in range(weeks_back, 0, -1):
+        monday = this_monday - timedelta(days=7 * n)
+        if result := build_weekly([monday + timedelta(days=i) for i in range(5)]):  # Mon..Fri
+            updates.append(result)
+    return updates
+
+
+def build_weekly(week_days):
     year, week, _ = week_days[-1].isocalendar()
     path = DATA / "weekly" / f"{year}-W{week:02d}.md"
     if path.exists():
@@ -367,7 +392,7 @@ def update_weekly(today):
     trades = [t for d in week_days if (j := load_json(insider_path(d))) for t in j["trades"]]
     sessions = [j for d in week_days if (j := load_json(market_path(d)))]
     if not trades and not sessions:
-        print("weekly: no data for this week")
+        print(f"weekly: no data for {year}-W{week:02d}")
         return None
 
     buys = sorted((t for t in trades if t["type"] == "buy"), key=lambda t: t["value"], reverse=True)
@@ -419,7 +444,7 @@ def write_readme(today):
     parts = [
         "# 📊 Market Radar\n",
         "An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) "
-        "and **US market performance**, updated every weekday with a recap each Monday. Collected by GitHub Actions.\n",
+        "and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.\n",
         f"**Last updated:** {today}\n",
     ]
 
@@ -452,12 +477,14 @@ def write_readme(today):
 
     parts.append(
         "## How it works\n\n"
-        "- [`scripts/update.py`](scripts/update.py) (Python stdlib only) runs every weekday via "
-        "[`.github/workflows/daily.yml`](.github/workflows/daily.yml).\n"
+        "- [`scripts/update.py`](scripts/update.py) (Python stdlib only) runs via "
+        "[`.github/workflows/daily.yml`](.github/workflows/daily.yml) on four or five days a week; "
+        "[`scripts/schedule.py`](scripts/schedule.py) picks the days off from the ISO week number.\n"
+        "- Every stage backfills: a missed day is collected by the next run that sees the gap.\n"
         "- **Insider trades:** reads SEC EDGAR's daily index, parses every Form 4, and keeps open-market "
         "purchases (code `P`) and sales (code `S`).\n"
         "- **Market:** closing prices for major index ETFs, the 11 S&P sector ETFs, and 40 large-cap stocks.\n"
-        "- **Weekly recap:** every Monday, covering the week just ended, including cluster buys "
+        "- **Weekly recap:** one per completed week, including cluster buys "
         "(multiple insiders buying the same company).\n"
         "- Raw JSON lives in [`data/`](data) for anyone who wants to analyze it.\n\n"
         f"{DISCLAIMER}\n"
@@ -485,7 +512,7 @@ def main():
     def attempt(fn, *fn_args):
         try:
             if result := fn(*fn_args):
-                updates.append(result)
+                updates.extend(result if isinstance(result, list) else [result])
         except Exception as e:
             errors.append(f"{fn.__name__}: {e}")
             print(f"error: {fn.__name__}: {e}", file=sys.stderr)
