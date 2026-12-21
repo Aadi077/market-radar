@@ -2,7 +2,7 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-20
 
 ## Market close · 2026-12-18
 
