@@ -2,52 +2,52 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-20
+**Last updated:** 2026-12-22
 
-## Market close · 2026-12-18
+## Market close · 2026-12-21
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 727.39 | +1.15% |
-| Nasdaq 100 (QQQ) | 677.90 | +1.57% |
-| Dow 30 (DIA) | 495.34 | +1.04% |
-| Russell 2000 (IWM) | 266.81 | +0.71% |
+| S&P 500 (SPY) | 731.48 | +0.56% |
+| Nasdaq 100 (QQQ) | 677.99 | +0.01% |
+| Dow 30 (DIA) | 497.38 | +0.41% |
+| Russell 2000 (IWM) | 267.59 | +0.29% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **PLTR** +4.86% · **TSLA** +4.60% · **CSCO** +4.59% · **MSFT** +2.95% · **XOM** +2.78%  
-**Top large-cap decliners:** **MRK** -1.36% · **CRM** -0.99% · **LLY** -0.75% · **UNH** -0.54% · **TMO** +0.05%
+**Top large-cap gainers:** **GE** +2.88% · **GOOGL** +2.72% · **NFLX** +2.50% · **AVGO** +2.24% · **AMZN** +1.98%  
+**Top large-cap decliners:** **PEP** -1.82% · **AMD** -1.54% · **CRM** -1.47% · **HD** -1.40% · **ADBE** -1.21%
 
-## Biggest insider buys · filed 2026-12-18
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| **DAL** DELTA AIR LINES, INC. | BERKSHIRE HATHAWAY INC | 10% Owner | $308.4M | 3,815,762 | $80.83 | [Form 4](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm) |
-| 5C Lending Partners Corp. | LIBERTY MUTUAL HOLDING Co INC. | 10% Owner | $24.4M | 993,688 | $24.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/1998387/000119312526503362/0001193125-26-503362-index.htm) |
-| **FMFG** Farmers & Merchants Bancshares, Inc. | RENBAUM BARRY J., RENBAUM CAROL ELLEN | 10% Owner | $13.1M | 6,998 | $1,867.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1698022/000163168026000002/0001631680-26-000002-index.htm) |
-| **BWG** BrandywineGLOBAL-Global Income Opportunities Fund Inc | THRIVENT FINANCIAL FOR LUTHERANS | 10% Owner | $7.0M | 700,000 | $10.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1504545/000031498426000054/0000314984-26-000054-index.htm) |
-| **ANGX** Angel Studios, Inc. | Sarowitz Steven I | Director | $2.7M | 622,636 | $4.29 | [Form 4](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000116/0001865200-26-000116-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $124.96 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/0001666120-26-000058-index.htm) |
-| **ZVIA** Zevia PBC | Topline Capital Management, LLC, McBirney Collin |  | $1.2M | 1,490,423 | $0.78 | [Form 4](https://www.sec.gov/Archives/edgar/data/1792547/000179254926000043/0001792549-26-000043-index.htm) |
-| **ZVIA** Zevia PBC | Topline Capital Partners, LP | 10% Owner | $1.2M | 1,490,423 | $0.78 | [Form 4](https://www.sec.gov/Archives/edgar/data/1754074/000175407426000006/0001754074-26-000006-index.htm) |
-| **DSM** BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC. | Saba Capital Management, L.P. | 10% Owner | $1.1M | 217,906 | $5.25 | [Form 4](https://www.sec.gov/Archives/edgar/data/855887/000151028126000555/0001510281-26-000555-index.htm) |
-| **TCPC** BlackRock TCP Capital Corp. | Saba Capital Management, L.P. | 10% Owner | $1.1M | 304,236 | $3.71 | [Form 4](https://www.sec.gov/Archives/edgar/data/1370755/000151028126000558/0001510281-26-000558-index.htm) |
-
-## Biggest insider sales · filed 2026-12-18
+## Biggest insider buys · filed 2026-12-21
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **SYY** Sysco Holdings Corp | Ki Atlantic Holdings Limited | 10% Owner | $5.0B | 66,725,133 | $75.67 | [Form 4](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) |
-| **BILI** Bilibili Inc. | Chen Rui | Chairman of the Board and CEO, Director, 10% Owner | $30.9M | 2,500,000 | $12.38 | [Form 4](https://www.sec.gov/Archives/edgar/data/1723690/000095010326019488/0000950103-26-019488-index.htm) |
-| **IOT** Samsara Inc. | Andreessen Marc L | Director | $24.7M | 600,000 | $41.15 | [Form 4](https://www.sec.gov/Archives/edgar/data/1160077/000116007726000015/0001160077-26-000015-index.htm) |
-| **BSY** BENTLEY SYSTEMS INC | Bentley Raymond B. | Director, 10% Owner | $19.3M | 500,000 | $38.70 | [Form 4](https://www.sec.gov/Archives/edgar/data/1031308/000110465926139137/0001104659-26-139137-index.htm) |
-| **LI** Li Auto Inc. | Wang Xing | Director, 10% Owner | $16.5M | 2,908,600 | $5.68 | [Form 4](https://www.sec.gov/Archives/edgar/data/1791706/000181859926000014/0001818599-26-000014-index.htm) |
+| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $127.3M | 1,177,540 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) |
+| **MFM** ABERDEEN MUNICIPAL INCOME FUND | JPMorgan Chase Bank, N.A. | 10% Owner | $60.0M | 600 | $100,000.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/801961/000119312526505817/0001193125-26-505817-index.htm) |
+| **KNOP** KNOT Offshore Partners LP | Seglem Trygve | Director | $50.5M | 4,036,424 | $12.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm) |
+| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $43.9M | 405,814 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000271/0001008886-26-000271-index.htm) |
+| 5C Lending Partners Corp. | MSD CAPITAL, L.P., MSD Portfolio L.P. - Investments, Noble Environmental Investments, LLC, DELL MICHAEL S | 10% Owner | $23.9M | 973,961 | $24.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/1998387/000119312526505333/0001193125-26-505333-index.htm) |
+| **CRH** CRH PUBLIC LTD CO | Buckley Peter J. | See Remarks | $5.3M | 62,799 | $85.01 | [Form 4](https://www.sec.gov/Archives/edgar/data/2040319/000119312526505334/0001193125-26-505334-index.htm) |
+| **BPRE** Bluerock Private Real Estate Fund | KAMFAR RAMIN | Director | $2.7M | 230,000 | $11.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022121/0001398344-26-022121-index.htm) |
+| **OPTU** Optimum Communications, Inc. | SUBIN NEIL S, MILFAM LLC, MILFAM GP, LLC, Dark Mirage, LP | 10% Owner | $2.5M | 5,000,000 | $0.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/2023628/000121390026131509/0001213900-26-131509-index.htm) |
+| Hamilton Lane Private Secondary Fund | Gildea Brian Charles | Co-President/Co-PEO, Director | $2.0M | 153,531 | $13.03 | [Form 4](https://www.sec.gov/Archives/edgar/data/1979235/000121390026131316/0001213900-26-131316-index.htm) |
+| **MCHP** MICROCHIP TECHNOLOGY INC | Sanghi Steve | President, CEO and Chair of Bd, Director | $2.0M | 31,000 | $63.79 | [Form 4](https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-18.md`](data/insider/2026/12/2026-12-18.md)
+## Biggest insider sales · filed 2026-12-21
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **ATAT** Atour Lifestyle Holdings Ltd | Wang Haijun | Chief Executive Officer, Director | $162.7M | 4,600,000 | $35.37 | [Form 4](https://www.sec.gov/Archives/edgar/data/1853717/000095010326019583/0000950103-26-019583-index.htm) |
+| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $127.3M | 1,177,540 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) |
+| **VOR** Vor Biopharma Inc. | RA CAPITAL MANAGEMENT, L.P., RA Capital Healthcare Fund LP, Kolchinsky Peter, Shah Rajeev M. | 10% Owner | $48.8M | 2,156,346 | $22.62 | [Form 4](https://www.sec.gov/Archives/edgar/data/1384859/000123191926001760/0001231919-26-001760-index.htm) |
+| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $43.9M | 405,814 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000271/0001008886-26-000271-index.htm) |
+| **FLYW** Flywire Corp | Voss Capital, LP, Voss Value Master Fund, LP, Voss Value-Oriented Special Situations Fund, LP, Voss Advisors GP, LLC, Cocke Travis W. | 10% Owner | $35.6M | 1,603,812 | $22.19 | [Form 4](https://www.sec.gov/Archives/edgar/data/1798383/000206075726000065/0002060757-26-000065-index.htm) |
+
+Full list: [`data/insider/2026/12/2026-12-21.md`](data/insider/2026/12/2026-12-21.md)
 
 ## Latest weekly recap
 
-[2026-W50](data/weekly/2026-W50.md)
+[2026-W51](data/weekly/2026-W51.md)
 
 ## How it works
 
