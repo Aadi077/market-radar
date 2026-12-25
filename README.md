@@ -2,48 +2,48 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-24
 
-## Market close · 2026-12-21
+## Market close · 2026-12-24
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 731.48 | +0.56% |
-| Nasdaq 100 (QQQ) | 677.99 | +0.01% |
-| Dow 30 (DIA) | 497.38 | +0.41% |
-| Russell 2000 (IWM) | 267.59 | +0.29% |
+| S&P 500 (SPY) | 740.23 | +0.79% |
+| Nasdaq 100 (QQQ) | 680.84 | +0.53% |
+| Dow 30 (DIA) | 504.53 | +0.87% |
+| Russell 2000 (IWM) | 268.07 | +0.49% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **GE** +2.88% · **GOOGL** +2.72% · **NFLX** +2.50% · **AVGO** +2.24% · **AMZN** +1.98%  
-**Top large-cap decliners:** **PEP** -1.82% · **AMD** -1.54% · **CRM** -1.47% · **HD** -1.40% · **ADBE** -1.21%
+**Top large-cap gainers:** **ADBE** +2.07% · **ORCL** +1.88% · **CRM** +1.87% · **MA** +1.80% · **CSCO** +1.63%  
+**Top large-cap decliners:** **INTC** -1.60% · **AMD** -1.34% · **AVGO** -0.32% · **TSLA** -0.13% · **PLTR** +0.16%
 
-## Biggest insider buys · filed 2026-12-21
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $127.3M | 1,177,540 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) |
-| **MFM** ABERDEEN MUNICIPAL INCOME FUND | JPMorgan Chase Bank, N.A. | 10% Owner | $60.0M | 600 | $100,000.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/801961/000119312526505817/0001193125-26-505817-index.htm) |
-| **KNOP** KNOT Offshore Partners LP | Seglem Trygve | Director | $50.5M | 4,036,424 | $12.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm) |
-| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $43.9M | 405,814 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000271/0001008886-26-000271-index.htm) |
-| 5C Lending Partners Corp. | MSD CAPITAL, L.P., MSD Portfolio L.P. - Investments, Noble Environmental Investments, LLC, DELL MICHAEL S | 10% Owner | $23.9M | 973,961 | $24.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/1998387/000119312526505333/0001193125-26-505333-index.htm) |
-| **CRH** CRH PUBLIC LTD CO | Buckley Peter J. | See Remarks | $5.3M | 62,799 | $85.01 | [Form 4](https://www.sec.gov/Archives/edgar/data/2040319/000119312526505334/0001193125-26-505334-index.htm) |
-| **BPRE** Bluerock Private Real Estate Fund | KAMFAR RAMIN | Director | $2.7M | 230,000 | $11.75 | [Form 4](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022121/0001398344-26-022121-index.htm) |
-| **OPTU** Optimum Communications, Inc. | SUBIN NEIL S, MILFAM LLC, MILFAM GP, LLC, Dark Mirage, LP | 10% Owner | $2.5M | 5,000,000 | $0.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/2023628/000121390026131509/0001213900-26-131509-index.htm) |
-| Hamilton Lane Private Secondary Fund | Gildea Brian Charles | Co-President/Co-PEO, Director | $2.0M | 153,531 | $13.03 | [Form 4](https://www.sec.gov/Archives/edgar/data/1979235/000121390026131316/0001213900-26-131316-index.htm) |
-| **MCHP** MICROCHIP TECHNOLOGY INC | Sanghi Steve | President, CEO and Chair of Bd, Director | $2.0M | 31,000 | $63.79 | [Form 4](https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm) |
-
-## Biggest insider sales · filed 2026-12-21
+## Biggest insider buys · filed 2026-12-23
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **ATAT** Atour Lifestyle Holdings Ltd | Wang Haijun | Chief Executive Officer, Director | $162.7M | 4,600,000 | $35.37 | [Form 4](https://www.sec.gov/Archives/edgar/data/1853717/000095010326019583/0000950103-26-019583-index.htm) |
-| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $127.3M | 1,177,540 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) |
-| **VOR** Vor Biopharma Inc. | RA CAPITAL MANAGEMENT, L.P., RA Capital Healthcare Fund LP, Kolchinsky Peter, Shah Rajeev M. | 10% Owner | $48.8M | 2,156,346 | $22.62 | [Form 4](https://www.sec.gov/Archives/edgar/data/1384859/000123191926001760/0001231919-26-001760-index.htm) |
-| **NNI** NELNET INC | DUNLAP MICHAEL S | Executive Chairman of Board, Director, 10% Owner | $43.9M | 405,814 | $108.12 | [Form 4](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000271/0001008886-26-000271-index.htm) |
-| **FLYW** Flywire Corp | Voss Capital, LP, Voss Value Master Fund, LP, Voss Value-Oriented Special Situations Fund, LP, Voss Advisors GP, LLC, Cocke Travis W. | 10% Owner | $35.6M | 1,603,812 | $22.19 | [Form 4](https://www.sec.gov/Archives/edgar/data/1798383/000206075726000065/0002060757-26-000065-index.htm) |
+| Sixth Street Lending Partners | Waxman Alan | Vice President | $71.7M | 2,491,395 | $28.79 | [Form 4](https://www.sec.gov/Archives/edgar/data/1925309/000119312526508579/0001193125-26-508579-index.htm) |
+| BROOKFIELD REAL ESTATE INCOME TRUST INC. | Brookfield Corp Ltd., Brookfield REIT Adviser LLC | 10% Owner | $37.9M | 3,590,936 | $10.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/1713407/000119312526507945/0001193125-26-507945-index.htm) |
+| Keenova Therapeutics plc | Silver Point Capital, L.P., MULE EDWARD A, O'Shea Robert J | 10% Owner | $13.7M | 157,000 | $87.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1567892/000119312526508899/0001193125-26-508899-index.htm) |
+| Keenova Therapeutics plc | GOLDENTREE ASSET MANAGEMENT LP, GoldenTree Asset Management LLC, Tananbaum Steven A. | 10% Owner | $8.8M | 100,000 | $87.50 | [Form 4](https://www.sec.gov/Archives/edgar/data/1278951/000149315226058140/0001493152-26-058140-index.htm) |
+| **PRLD** Prelude Therapeutics Inc | Bonita David P | Director, 10% Owner | $8.0M | 2,000,000 | $4.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1572451/000094787126001131/0000947871-26-001131-index.htm) |
+| **PRLD** Prelude Therapeutics Inc | ORBIMED ADVISORS LLC, OrbiMed Capital GP VI LLC, ORBIMED CAPITAL LLC, OrbiMed Genesis GP LLC | Director, 10% Owner | $8.0M | 2,000,000 | $4.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm) |
+| Blackstone Private Real Estate Credit & Income Fund | Blackstone Private Multi-Asset Credit & Income Fund, Blackstone Private Credit Strategies LLC, Blackstone Intermediary Holdco L.L.C., BLACKSTONE SECURITIES PARTNERS L.P., Blackstone Advisory Services L.L.C., Blackstone Private Real Estate Credit & Income Fund (Offshore Strategic Feeder Fund) L.P., BREC Offshore Feeder GP, L.L.C. | 10% Owner | $6.8M | 260,526 | $26.17 | [Form 4](https://www.sec.gov/Archives/edgar/data/792326/000121390026132534/0001213900-26-132534-index.htm) |
+| Blackstone Private Real Estate Credit & Income Fund | Blackstone Holdings IV L.P., Blackstone Holdings IV GP L.P., Blackstone Holdings IV GP Management (Delaware) L.P., Blackstone Holdings IV GP Management L.L.C., Blackstone Holdings I L.P., Blackstone Holdings I/II GP L.L.C., Blackstone Inc., Blackstone Group Management L.L.C., SCHWARZMAN STEPHEN A | 10% Owner | $6.8M | 260,526 | $26.17 | [Form 4](https://www.sec.gov/Archives/edgar/data/1404071/000121390026132515/0001213900-26-132515-index.htm) |
+| **APEI** AMERICAN PUBLIC EDUCATION INC | 325 CAPITAL LLC, 325 Capital Master Fund LP, 325 Capital GP, LLC, FRIEDBERG DANIEL M., Shrivastava Anil K, Braner Michael David | Director | $6.5M | 158,720 | $40.81 | [Form 4](https://www.sec.gov/Archives/edgar/data/1873893/000092189526003389/0000921895-26-003389-index.htm) |
+| **BTMD** biote Corp. | 325 CAPITAL LLC, 325 Capital Master Fund LP, 325 Capital GP, LLC, FRIEDBERG DANIEL M., Shrivastava Anil K, Braner Michael David | 10% Owner | $5.5M | 916,055 | $6.05 | [Form 4](https://www.sec.gov/Archives/edgar/data/1873893/000092189526003390/0000921895-26-003390-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-21.md`](data/insider/2026/12/2026-12-21.md)
+## Biggest insider sales · filed 2026-12-23
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **CRWD** CrowdStrike Holdings, Inc. | Kurtz George | PRESIDENT AND CEO, Director | $21.7M | 84,740 | $255.49 | [Form 4](https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/0001778564-26-000239-index.htm) |
+| **DNTH** Dianthus Therapeutics, Inc. /DE/ | Garcia Marino | CEO AND PRESIDENT, Director | $20.3M | 200,000 | $101.29 | [Form 4](https://www.sec.gov/Archives/edgar/data/1690585/000166986626000012/0001669866-26-000012-index.htm) |
+| **SPCX** SPACE EXPLORATION TECHNOLOGIES CORP | Shotwell Gwynne | President and COO, Director | $18.9M | 123,970 | $152.22 | [Form 4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/0001104659-26-140710-index.htm) |
+| **WDAY** Workday, Inc. | DUFFIELD DAVID A | 10% Owner | $17.6M | 107,500 | $163.96 | [Form 4](https://www.sec.gov/Archives/edgar/data/938071/000093807126000079/0000938071-26-000079-index.htm) |
+| **AVGO** Broadcom Inc. | TAN HOCK E | President and CEO, Director | $17.2M | 43,836 | $392.66 | [Form 4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/0001730168-26-000102-index.htm) |
+
+Full list: [`data/insider/2026/12/2026-12-23.md`](data/insider/2026/12/2026-12-23.md)
 
 ## Latest weekly recap
 
