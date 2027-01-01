@@ -2,48 +2,48 @@
 
 An automatically updated record of **insider trading** (SEC Form 4 open-market buys and sales) and **US market performance**, with a recap of every completed week. Collected by GitHub Actions.
 
-**Last updated:** 2026-12-30
+**Last updated:** 2026-12-31
 
-## Market close · 2026-12-30
+## Market close · 2026-12-31
 
 | Index | Close | Change |
 |---|---:|---:|
-| S&P 500 (SPY) | 729.61 | -0.90% |
-| Nasdaq 100 (QQQ) | 669.63 | -0.75% |
-| Dow 30 (DIA) | 498.80 | -0.99% |
-| Russell 2000 (IWM) | 262.45 | -1.55% |
+| S&P 500 (SPY) | 723.41 | -0.85% |
+| Nasdaq 100 (QQQ) | 662.52 | -1.06% |
+| Dow 30 (DIA) | 494.26 | -0.91% |
+| Russell 2000 (IWM) | 259.94 | -0.96% |
 
 ![Sector performance](charts/sectors-daily.svg)
 
-**Top large-cap gainers:** **PLTR** +2.11% · **CSCO** +1.80% · **TSLA** +0.86% · **IBM** +0.38% · **BRK-B** +0.08%  
-**Top large-cap decliners:** **NVDA** -2.46% · **META** -2.34% · **PEP** -2.16% · **CRM** -2.14% · **HD** -1.78%
+**Top large-cap gainers:** **CVX** +1.29% · **XOM** +1.19% · **TSLA** +0.63% · **PEP** +0.35% · **ADBE** +0.20%  
+**Top large-cap decliners:** **GE** -2.98% · **CSCO** -2.23% · **IBM** -2.23% · **ORCL** -2.10% · **V** -2.00%
 
-## Biggest insider buys · filed 2026-12-28
-
-| Company | Insider | Role | Value | Shares | Avg price | Filing |
-|---|---|---|---:|---:|---:|---|
-| **UA** Under Armour, Inc. | WATSA V PREM ET AL, FAIRFAX FINANCIAL HOLDINGS LTD/ CAN | 10% Owner | $29.4M | 6,677,749 | $4.40 | [Form 4](https://www.sec.gov/Archives/edgar/data/915191/000094787126001134/0000947871-26-001134-index.htm) |
-| **UTI** UNIVERSAL TECHNICAL INSTITUTE INC | Coliseum Capital Management, LLC, Shackelton Christopher S, Coliseum Capital, LLC, COLISEUM CAPITAL PARTNERS, L.P., Gray Adam | Director | $25.2M | 950,613 | $26.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/1356974/000119312526510972/0001193125-26-510972-index.htm) |
-| **DMAC** DiaMedica Therapeutics Inc. | TRILL AB, STAHLBERG JAN | 10% Owner | $12.5M | 1,562,500 | $7.98 | [Form 4](https://www.sec.gov/Archives/edgar/data/1401040/000188743626000007/0001887436-26-000007-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $128.41 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000063/0001666120-26-000063-index.htm) |
-| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $125.51 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000062/0001666120-26-000062-index.htm) |
-| **GEMI** Gemini Space Station, Inc. | Winklevoss Capital Fund, LLC, Winklevoss Cameron Howard, Winklevoss Tyler Howard | Director, 10% Owner | $1.5M | 1,183,462 | $1.25 | [Form 4](https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm) |
-| **BNC** BNB Standard Corp | YZILabs Management Ltd., Zhao Changpeng | 10% Owner | $1.4M | 482,694 | $2.91 | [Form 4](https://www.sec.gov/Archives/edgar/data/1482541/000092189526003399/0000921895-26-003399-index.htm) |
-| **MITT** TPG Mortgage Investment Trust, Inc. | Smith Nicholas P | Chief Investment Officer, Director | $792.8K | 183,000 | $4.33 | [Form 4](https://www.sec.gov/Archives/edgar/data/1858499/000162828026081305/0001628280-26-081305-index.htm) |
-| **CLDI** Calidi Biotherapeutics, Inc. | Leftwich Scott | Director | $500.0K | 526,316 | $0.95 | [Form 4](https://www.sec.gov/Archives/edgar/data/1855485/000149315226058526/0001493152-26-058526-index.htm) |
-| **ABEO** ABEONA THERAPEUTICS INC. | Funicular Funds, LP, Cable Car Capital, LP, Ma-Weaver Jacob | 10% Owner | $463.2K | 180,686 | $2.56 | [Form 4](https://www.sec.gov/Archives/edgar/data/318306/000207367926000186/0002073679-26-000186-index.htm) |
-
-## Biggest insider sales · filed 2026-12-28
+## Biggest insider buys · filed 2026-12-30
 
 | Company | Insider | Role | Value | Shares | Avg price | Filing |
 |---|---|---|---:|---:|---:|---|
-| **ESLT** ELBIT SYSTEMS LTD | Machlis Bezhalel | President and CEO | $97.6M | 122,789 | $795.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1027664/000117891326005907/0001178913-26-005907-index.htm) |
-| **KNTK** Kinetik Holdings Inc. | ISQ Global Fund II GP LLC, I Squared Capital, LLC, ISQ Holdings, LLC, Wahba Sadek, Bhandari Gautam | 10% Owner | $28.9M | 489,547 | $59.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005449/0000905148-26-005449-index.htm) |
-| **VRT** Vertiv Holdings Co | Sanghi Anand | Pres. Americas | $19.7M | 107,591 | $182.69 | [Form 4](https://www.sec.gov/Archives/edgar/data/1843242/000095014226003362/0000950142-26-003362-index.htm) |
-| **ESLT** ELBIT SYSTEMS LTD | Kagan Yaacov Shimon | Executive Vice President, CFO | $18.2M | 22,890 | $795.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/1027664/000117891326005901/0001178913-26-005901-index.htm) |
-| **GRDN** Guardian Pharmacy Services, Inc. | BINDLEY WILLIAM E | Director, 10% Owner | $14.9M | 284,396 | $52.45 | [Form 4](https://www.sec.gov/Archives/edgar/data/903539/000119312526510702/0001193125-26-510702-index.htm) |
+| AGL Private Credit Income Fund | Abu Dhabi Investment Authority, Platinum International Investment Holding RSC Ltd, Platinum Falcon B 2018 RSC Ltd, Platinum Bird C 2024 RSC Ltd | 10% Owner | $37.9M | 1,633,798 | $23.21 | [Form 4](https://www.sec.gov/Archives/edgar/data/2011498/000119312526515031/0001193125-26-515031-index.htm) |
+| **KYMR** Kymera Therapeutics, Inc. | BAKER BROS. ADVISORS LP, 667, L.P., Baker Bros. Advisors (GP) LLC, Baker Brothers Life Sciences LP, BAKER FELIX, BAKER JULIAN, BBA 860W S Fund, L.P., BBA 860W G Fund, L.P., BBA 860W A Fund, L.P. | Director, 10% Owner | $20.0M | 131,460 | $152.14 | [Form 4](https://www.sec.gov/Archives/edgar/data/1551139/000119312526515534/0001193125-26-515534-index.htm) |
+| **BORR** Borr Drilling Ltd | Troim Tor Olav | Director | $18.2M | 4,000,000 | $4.55 | [Form 4](https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm) |
+| **FUND** SPROTT FOCUS TRUST INC. | GEORGE W WHITNEY | Director, 10% Owner | $4.8M | 563,018 | $8.54 | [Form 4](https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm) |
+| **TEAM** Atlassian Corp | Cannon-Brookes Michael | CEO, Co-Founder, Director, 10% Owner | $1.7M | 13,400 | $128.19 | [Form 4](https://www.sec.gov/Archives/edgar/data/1650372/000166612026000065/0001666120-26-000065-index.htm) |
+| **VRNO** Verano Holdings Corp. | Archos George Peter | CEO, President, Director | $1.3M | 700,000 | $1.84 | [Form 4](https://www.sec.gov/Archives/edgar/data/1935777/000149315226058850/0001493152-26-058850-index.htm) |
+| **SJT** SAN JUAN BASIN ROYALTY TRUST | OLIVER ERIC L, SoftVest, LP, SoftVest GP I, LLC | 10% Owner | $737.2K | 149,288 | $4.94 | [Form 4](https://www.sec.gov/Archives/edgar/data/1168602/000110465926141698/0001104659-26-141698-index.htm) |
+| **SDHY** PGIM Global High Yield Fund, Inc. | Cignarella Robert |  | $668.3K | 45,000 | $14.85 | [Form 4](https://www.sec.gov/Archives/edgar/data/1601702/000160170226000001/0001601702-26-000001-index.htm) |
+| **PRTA** PROTHENA CORP PUBLIC LTD CO | SCULLY WILLIAM P | 10% Owner | $371.1K | 50,000 | $7.42 | [Form 4](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000033/0001045463-26-000033-index.htm) |
+| **LEE** LEE ENTERPRISES, Inc | Quint Digital Ltd | 10% Owner | $347.6K | 45,177 | $7.69 | [Form 4](https://www.sec.gov/Archives/edgar/data/58361/000201162026000008/0002011620-26-000008-index.htm) |
 
-Full list: [`data/insider/2026/12/2026-12-28.md`](data/insider/2026/12/2026-12-28.md)
+## Biggest insider sales · filed 2026-12-30
+
+| Company | Insider | Role | Value | Shares | Avg price | Filing |
+|---|---|---|---:|---:|---:|---|
+| **ABNB** Airbnb, Inc. | Chesky Brian | CEO and Chairman, Director, 10% Owner | $37.9M | 208,219 | $181.88 | [Form 4](https://www.sec.gov/Archives/edgar/data/1559720/000119312526515471/0001193125-26-515471-index.htm) |
+| **ELMT** Elmet Group Co. | Schott George P. | 10% Owner | $20.0M | 1,000,000 | $20.00 | [Form 4](https://www.sec.gov/Archives/edgar/data/2101698/000121390026134196/0001213900-26-134196-index.htm) |
+| **WDAY** Workday, Inc. | DUFFIELD DAVID A | 10% Owner | $17.9M | 107,500 | $166.18 | [Form 4](https://www.sec.gov/Archives/edgar/data/938071/000093807126000081/0000938071-26-000081-index.htm) |
+| **BRZE** Braze, Inc. | Agrawal Neeraj | Director | $14.2M | 304,120 | $46.68 | [Form 4](https://www.sec.gov/Archives/edgar/data/1532809/000153280926000010/0001532809-26-000010-index.htm) |
+| **GRDN** Guardian Pharmacy Services, Inc. | BINDLEY WILLIAM E | Director, 10% Owner | $10.0M | 196,092 | $51.14 | [Form 4](https://www.sec.gov/Archives/edgar/data/903539/000119312526515293/0001193125-26-515293-index.htm) |
+
+Full list: [`data/insider/2026/12/2026-12-30.md`](data/insider/2026/12/2026-12-30.md)
 
 ## Latest weekly recap
 
