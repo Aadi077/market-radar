@@ -1,0 +1,2248 @@
+{
+ "filing_date": "2026-12-30",
+ "form4_count": 302,
+ "trades": [
+  {
+   "type": "buy",
+   "issuer": "AGL Private Credit Income Fund",
+   "ticker": "",
+   "insiders": [
+    "Abu Dhabi Investment Authority",
+    "Platinum International Investment Holding RSC Ltd",
+    "Platinum Falcon B 2018 RSC Ltd",
+    "Platinum Bird C 2024 RSC Ltd"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 1633798,
+   "avg_price": 23.21,
+   "value": 37920444,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515031",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011498/000119312526515031/0001193125-26-515031-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Airbnb, Inc.",
+   "ticker": "ABNB",
+   "insiders": [
+    "Chesky Brian"
+   ],
+   "roles": [
+    "CEO and Chairman",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 208219,
+   "avg_price": 181.88,
+   "value": 37871384,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515471",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526515471/0001193125-26-515471-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Elmet Group Co.",
+   "ticker": "ELMT",
+   "insiders": [
+    "Schott George P."
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 1000000,
+   "avg_price": 20.0,
+   "value": 20000000,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001213900-26-134196",
+   "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026134196/0001213900-26-134196-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Kymera Therapeutics, Inc.",
+   "ticker": "KYMR",
+   "insiders": [
+    "BAKER BROS. ADVISORS LP",
+    "667, L.P.",
+    "Baker Bros. Advisors (GP) LLC",
+    "Baker Brothers Life Sciences LP",
+    "BAKER FELIX",
+    "BAKER JULIAN",
+    "BBA 860W S Fund, L.P.",
+    "BBA 860W G Fund, L.P.",
+    "BBA 860W A Fund, L.P."
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 131460,
+   "avg_price": 152.14,
+   "value": 19999863,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515534",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551139/000119312526515534/0001193125-26-515534-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Borr Drilling Ltd",
+   "ticker": "BORR",
+   "insiders": [
+    "Troim Tor Olav"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 4000000,
+   "avg_price": 4.55,
+   "value": 18200000,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001628280-26-081463",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Workday, Inc.",
+   "ticker": "WDAY",
+   "insiders": [
+    "DUFFIELD DAVID A"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 107500,
+   "avg_price": 166.18,
+   "value": 17864049,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0000938071-26-000081",
+   "url": "https://www.sec.gov/Archives/edgar/data/938071/000093807126000081/0000938071-26-000081-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Braze, Inc.",
+   "ticker": "BRZE",
+   "insiders": [
+    "Agrawal Neeraj"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 304120,
+   "avg_price": 46.68,
+   "value": 14194854,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001532809-26-000010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532809/000153280926000010/0001532809-26-000010-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Guardian Pharmacy Services, Inc.",
+   "ticker": "GRDN",
+   "insiders": [
+    "BINDLEY WILLIAM E"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 196092,
+   "avg_price": 51.14,
+   "value": 10027684,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515293",
+   "url": "https://www.sec.gov/Archives/edgar/data/903539/000119312526515293/0001193125-26-515293-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Guardian Pharmacy Services, Inc.",
+   "ticker": "GRDN",
+   "insiders": [
+    "Bindley Capital Partners I, LLC"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 196092,
+   "avg_price": 51.14,
+   "value": 10027684,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515295",
+   "url": "https://www.sec.gov/Archives/edgar/data/2038820/000119312526515295/0001193125-26-515295-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Guardian Pharmacy Services, Inc.",
+   "ticker": "GRDN",
+   "insiders": [
+    "Salentine Thomas J Jr"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 196092,
+   "avg_price": 51.14,
+   "value": 10027684,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515292",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802255/000119312526515292/0001193125-26-515292-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Optimum Communications, Inc.",
+   "ticker": "OPTU",
+   "insiders": [
+    "SUBIN NEIL S",
+    "MILFAM LLC",
+    "MILFAM GP, LLC",
+    "Dark Mirage, LP"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 13744621,
+   "avg_price": 0.43,
+   "value": 5910187,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001213900-26-134187",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023628/000121390026134187/0001213900-26-134187-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Inter & Co, Inc.",
+   "ticker": "INTR",
+   "insiders": [
+    "de Souza Maia Maria Fernanda Nazareth Teixeira"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 1369949,
+   "avg_price": 3.95,
+   "value": 5411299,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001104659-26-141662",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864163/000110465926141662/0001104659-26-141662-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "PDD Holdings Inc.",
+   "ticker": "PDD",
+   "insiders": [
+    "Zhao Jiazhen"
+   ],
+   "roles": [
+    "Co-Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 60000,
+   "avg_price": 88.46,
+   "value": 5307600,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001104659-26-141463",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926141463/0001104659-26-141463-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "CrowdStrike Holdings, Inc.",
+   "ticker": "CRWD",
+   "insiders": [
+    "Kurtz George"
+   ],
+   "roles": [
+    "PRESIDENT AND CEO",
+    "Director"
+   ],
+   "shares": 20000,
+   "avg_price": 260.19,
+   "value": 5203854,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001778564-26-000243",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000243/0001778564-26-000243-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "SPROTT FOCUS TRUST INC.",
+   "ticker": "FUND",
+   "insiders": [
+    "GEORGE W WHITNEY"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 563018,
+   "avg_price": 8.54,
+   "value": 4808174,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515397",
+   "url": "https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "PETROBRAS - PETROLEO BRASILEIRO SA",
+   "ticker": "PBR",
+   "insiders": [
+    "Filho Jose Joao Abdalla"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 500000,
+   "avg_price": 8.37,
+   "value": 4185000,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001119639-26-000007",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116928/000111963926000007/0001119639-26-000007-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "PETROBRAS - PETROLEO BRASILEIRO SA",
+   "ticker": "PBR",
+   "insiders": [
+    "Filho Jose Joao Abdalla"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 500000,
+   "avg_price": 8.24,
+   "value": 4120000,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001119639-26-000005",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116928/000111963926000005/0001119639-26-000005-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "HERSHEY CO",
+   "ticker": "HSY",
+   "insiders": [
+    "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 20000,
+   "avg_price": 179.74,
+   "value": 3594730,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0000950142-26-003391",
+   "url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226003391/0000950142-26-003391-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "CONOCOPHILLIPS",
+   "ticker": "COP",
+   "insiders": [
+    "LEACH TIMOTHY A"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 23132,
+   "avg_price": 139.31,
+   "value": 3222549,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001193125-26-515675",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526515675/0001193125-26-515675-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+   "ticker": "UVE",
+   "insiders": [
+    "Donaghy Stephen"
+   ],
+   "roles": [
+    "CEO",
+    "Director"
+   ],
+   "shares": 50000,
+   "avg_price": 44.72,
+   "value": 2236000,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001492959-26-000007",
+   "url": "https://www.sec.gov/Archives/edgar/data/1492959/000149295926000007/0001492959-26-000007-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "PINTEREST, INC.",
+   "ticker": "PINS",
+   "insiders": [
+    "Silbermann Benjamin"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 93750,
+   "avg_price": 20.01,
+   "value": 1876059,
+   "transaction_dates": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "accession": "0001773914-26-000055",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506293/000177391426000055/0001773914-26-000055-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "AMETEK INC/",
+   "ticker": "AME",
+   "insiders": [
+    "Speranza Emanuela"
+   ],
+   "roles": [
+    "CHIEF COMMERCIAL OFFICER"
+   ],
+   "shares": 7670,
+   "avg_price": 241.2,
+   "value": 1850028,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001037868-26-000209",
+   "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000209/0001037868-26-000209-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insiders": [
+    "Cannon-Brookes Michael"
+   ],
+   "roles": [
+    "CEO, Co-Founder",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 13400,
+   "avg_price": 128.19,
+   "value": 1717733,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001666120-26-000065",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000065/0001666120-26-000065-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Aclaris Therapeutics, Inc.",
+   "ticker": "ACRS",
+   "insiders": [
+    "Walker Neal"
+   ],
+   "roles": [
+    "CEO",
+    "Director"
+   ],
+   "shares": 432509,
+   "avg_price": 3.55,
+   "value": 1533244,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "accession": "0001604457-26-000011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557746/000160445726000011/0001604457-26-000011-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "BANK BRADESCO",
+   "ticker": "BBD",
+   "insiders": [
+    "de Oliveira Andre Luis Duarte"
+   ],
+   "roles": [
+    "Executive Officer"
+   ],
+   "shares": 93917,
+   "avg_price": 14.17,
+   "value": 1330805,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001292814-26-005668",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160330/000129281426005668/0001292814-26-005668-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Verano Holdings Corp.",
+   "ticker": "VRNO",
+   "insiders": [
+    "Archos George Peter"
+   ],
+   "roles": [
+    "CEO, President",
+    "Director"
+   ],
+   "shares": 700000,
+   "avg_price": 1.84,
+   "value": 1285000,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058850",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935777/000149315226058850/0001493152-26-058850-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "AFLAC INC",
+   "ticker": "AFL",
+   "insiders": [
+    "Japan Post Holdings Co., Ltd."
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 10600,
+   "avg_price": 116.98,
+   "value": 1239988,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001104659-26-141751",
+   "url": "https://www.sec.gov/Archives/edgar/data/4977/000110465926141751/0001104659-26-141751-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Faeth Therapeutics, Inc.",
+   "ticker": "FTH",
+   "insiders": [
+    "Khosla Ventures VI, L.P.",
+    "Khosla Ventures Associates VI, LLC",
+    "Khosla Ventures Seed D, L.P.",
+    "Khosla Ventures Seed Associates D, LLC",
+    "VK Services, LLC",
+    "KHOSLA VINOD"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 161816,
+   "avg_price": 7.46,
+   "value": 1207147,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-515680",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829802/000119312526515680/0001193125-26-515680-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Meta Platforms, Inc.",
+   "ticker": "META",
+   "insiders": [
+    "Olivan Javier"
+   ],
+   "roles": [
+    "Chief Operating Officer"
+   ],
+   "shares": 1466,
+   "avg_price": 725.77,
+   "value": 1063979,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0000950103-26-020033",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/0000950103-26-020033-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Global Ship Lease, Inc.",
+   "ticker": "GSL",
+   "insiders": [
+    "Lister Thomas Arthur"
+   ],
+   "roles": [
+    "Chief Executive Officer"
+   ],
+   "shares": 25000,
+   "avg_price": 42.35,
+   "value": 1058785,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001140361-26-049889",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430725/000114036126049889/0001140361-26-049889-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Atlassian Corp",
+   "ticker": "TEAM",
+   "insiders": [
+    "Farquhar Scott"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 7574,
+   "avg_price": 128.21,
+   "value": 971045,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001666121-26-000050",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612126000050/0001666121-26-000050-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "COMPASS MINERALS INTERNATIONAL INC",
+   "ticker": "CMP",
+   "insiders": [
+    "KM&T Investment Holdings, LLC",
+    "Koch, Inc."
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 45662,
+   "avg_price": 19.97,
+   "value": 911681,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515290",
+   "url": "https://www.sec.gov/Archives/edgar/data/1227654/000119312526515290/0001193125-26-515290-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Apple Inc.",
+   "ticker": "AAPL",
+   "insiders": [
+    "Newstead Jennifer"
+   ],
+   "roles": [
+    "SVP, GC and Government Affairs"
+   ],
+   "shares": 2480,
+   "avg_price": 344.24,
+   "value": 853715,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001140361-26-049908",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/0001140361-26-049908-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Select Water Solutions, Inc.",
+   "ticker": "WTTR",
+   "insiders": [
+    "Schmitz John"
+   ],
+   "roles": [
+    "President & CEO",
+    "Director"
+   ],
+   "shares": 47926,
+   "avg_price": 17.0,
+   "value": 814742,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001539285-26-000015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539285/000153928526000015/0001539285-26-000015-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "SAN JUAN BASIN ROYALTY TRUST",
+   "ticker": "SJT",
+   "insiders": [
+    "OLIVER ERIC L",
+    "SoftVest, LP",
+    "SoftVest GP I, LLC"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 149288,
+   "avg_price": 4.94,
+   "value": 737199,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001104659-26-141698",
+   "url": "https://www.sec.gov/Archives/edgar/data/1168602/000110465926141698/0001104659-26-141698-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "PGIM Global High Yield Fund, Inc.",
+   "ticker": "SDHY",
+   "insiders": [
+    "Cignarella Robert"
+   ],
+   "roles": [],
+   "shares": 45000,
+   "avg_price": 14.85,
+   "value": 668331,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001601702-26-000001",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601702/000160170226000001/0001601702-26-000001-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "SUN COMMUNITIES INC",
+   "ticker": "SUI",
+   "insiders": [
+    "SHIFFMAN GARY A"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 5100,
+   "avg_price": 125.05,
+   "value": 637755,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0000912593-26-000296",
+   "url": "https://www.sec.gov/Archives/edgar/data/1171077/000091259326000296/0000912593-26-000296-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Sweetgreen, Inc.",
+   "ticker": "SG",
+   "insiders": [
+    "Jammet Nicolas"
+   ],
+   "roles": [
+    "Chief Concept Officer",
+    "Director"
+   ],
+   "shares": 40000,
+   "avg_price": 13.05,
+   "value": 521872,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001885246-26-000012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1885246/000188524626000012/0001885246-26-000012-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Bank of New York Mellon Corp",
+   "ticker": "BNY",
+   "insiders": [
+    "Minaya Jose"
+   ],
+   "roles": [
+    "Senior Executive VP"
+   ],
+   "shares": 3520,
+   "avg_price": 141.98,
+   "value": 499783,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-515422",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312526515422/0001193125-26-515422-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Fervo Energy Co",
+   "ticker": "FRVO",
+   "insiders": [
+    "Gradl Christian"
+   ],
+   "roles": [
+    "SVP, GeoBlock Factory"
+   ],
+   "shares": 27766,
+   "avg_price": 16.8,
+   "value": 466469,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001628280-26-081496",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026081496/0001628280-26-081496-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Samsara Inc.",
+   "ticker": "IOT",
+   "insiders": [
+    "Chadwick Jonathan"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 10000,
+   "avg_price": 43.33,
+   "value": 433347,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001375800-26-000007",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375800/000137580026000007/0001375800-26-000007-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Monachil Credit Income Fund",
+   "ticker": "MONIX",
+   "insiders": [
+    "Meli Ali"
+   ],
+   "roles": [
+    "President and CEO",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 40000,
+   "avg_price": 10.05,
+   "value": 402000,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001953760-26-000002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953760/000195376026000002/0001953760-26-000002-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "PROTHENA CORP PUBLIC LTD CO",
+   "ticker": "PRTA",
+   "insiders": [
+    "SCULLY WILLIAM P"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 50000,
+   "avg_price": 7.42,
+   "value": 371105,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001045463-26-000033",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000033/0001045463-26-000033-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Aclaris Therapeutics, Inc.",
+   "ticker": "ACRS",
+   "insiders": [
+    "Balthaser Kevin"
+   ],
+   "roles": [
+    "Chief Financial Officer"
+   ],
+   "shares": 100257,
+   "avg_price": 3.7,
+   "value": 370570,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001957554-26-000015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557746/000195755426000015/0001957554-26-000015-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "LEE ENTERPRISES, Inc",
+   "ticker": "LEE",
+   "insiders": [
+    "Quint Digital Ltd"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 45177,
+   "avg_price": 7.69,
+   "value": 347627,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0002011620-26-000008",
+   "url": "https://www.sec.gov/Archives/edgar/data/58361/000201162026000008/0002011620-26-000008-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "VERISIGN INC/CA",
+   "ticker": "VRSN",
+   "insiders": [
+    "BIDZOS D JAMES"
+   ],
+   "roles": [
+    "Exec. Chairman, Pres, & CEO",
+    "Director"
+   ],
+   "shares": 1000,
+   "avg_price": 343.37,
+   "value": 343370,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001204816-26-000078",
+   "url": "https://www.sec.gov/Archives/edgar/data/1204816/000120481626000078/0001204816-26-000078-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Criteo S.A.",
+   "ticker": "CRTO",
+   "insiders": [
+    "Komasinski Michael"
+   ],
+   "roles": [
+    "CEO",
+    "Director"
+   ],
+   "shares": 12254,
+   "avg_price": 26.55,
+   "value": 325344,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0002056554-26-000016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1576427/000205655426000016/0002056554-26-000016-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Protagonist Therapeutics, Inc",
+   "ticker": "PTGX",
+   "insiders": [
+    "PATEL DINESH V PH D"
+   ],
+   "roles": [
+    "President and CEO",
+    "Director"
+   ],
+   "shares": 2000,
+   "avg_price": 151.05,
+   "value": 302100,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001104659-26-141753",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120477/000110465926141753/0001104659-26-141753-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "STERLING INFRASTRUCTURE, INC.",
+   "ticker": "STRL",
+   "insiders": [
+    "ROSE B ANDREW"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 1000,
+   "avg_price": 296.61,
+   "value": 296607,
+   "transaction_dates": [
+    "2026-12-23"
+   ],
+   "accession": "0000874238-26-000130",
+   "url": "https://www.sec.gov/Archives/edgar/data/1451048/000087423826000130/0000874238-26-000130-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Globalstar, Inc.",
+   "ticker": "GSAT",
+   "insiders": [
+    "Ponder L Barbee IV"
+   ],
+   "roles": [
+    "General Counsel"
+   ],
+   "shares": 2887,
+   "avg_price": 87.69,
+   "value": 253173,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "accession": "0001496862-26-000024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1366868/000149686226000024/0001496862-26-000024-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "ANI PHARMACEUTICALS INC",
+   "ticker": "ANIP",
+   "insiders": [
+    "CAREY STEPHEN P."
+   ],
+   "roles": [
+    "SVP & CFO"
+   ],
+   "shares": 2850,
+   "avg_price": 78.38,
+   "value": 223383,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001674236-26-000030",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000167423626000030/0001674236-26-000030-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "DEXCOM INC",
+   "ticker": "DXCM",
+   "insiders": [
+    "Stern Sadie"
+   ],
+   "roles": [
+    "EVP Chief People & Culture Off"
+   ],
+   "shares": 2565,
+   "avg_price": 81.62,
+   "value": 209355,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001093557-26-000223",
+   "url": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000223/0001093557-26-000223-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Yatsen Holding Ltd",
+   "ticker": "YSG",
+   "insiders": [
+    "Yang Donghao"
+   ],
+   "roles": [
+    "Chief Financial Officer",
+    "Director"
+   ],
+   "shares": 1413280,
+   "avg_price": 0.13,
+   "value": 184645,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-513915",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526513915/0001193125-26-513915-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Cognyte Software Ltd.",
+   "ticker": "CGNT",
+   "insiders": [
+    "Chouli Sharon"
+   ],
+   "roles": [
+    "Chief Operating Officer"
+   ],
+   "shares": 20000,
+   "avg_price": 8.59,
+   "value": 171800,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001972190-26-000004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972190/000197219026000004/0001972190-26-000004-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Agora, Inc.",
+   "ticker": "API",
+   "insiders": [
+    "Zhao Bin"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 39555,
+   "avg_price": 3.93,
+   "value": 155499,
+   "transaction_dates": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "accession": "0001193125-26-515606",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526515606/0001193125-26-515606-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "LexinFintech Holdings Ltd.",
+   "ticker": "LX",
+   "insiders": [
+    "Xiao Wenjie"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 150370,
+   "avg_price": 1.0,
+   "value": 149744,
+   "transaction_dates": [
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515352",
+   "url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526515352/0001193125-26-515352-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "National CineMedia, Inc.",
+   "ticker": "NCMI",
+   "insiders": [
+    "Lesinski Thomas F."
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 92536,
+   "avg_price": 1.61,
+   "value": 148705,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-515364",
+   "url": "https://www.sec.gov/Archives/edgar/data/1629303/000119312526515364/0001193125-26-515364-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Blackstone Private Equity Strategies Fund L.P.",
+   "ticker": "",
+   "insiders": [
+    "Solotar Joan"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 3430,
+   "avg_price": 41.69,
+   "value": 143000,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515355",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930054/000119312526515355/0001193125-26-515355-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "BANCROFT FUND LTD",
+   "ticker": "BCV",
+   "insiders": [
+    "GABELLI MARIO J"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 6848,
+   "avg_price": 20.3,
+   "value": 139030,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001185533-26-000021",
+   "url": "https://www.sec.gov/Archives/edgar/data/9521/000118553326000021/0001185533-26-000021-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Freenome, Inc.",
+   "ticker": "FRNM",
+   "insiders": [
+    "Elliott Aaron Matthew"
+   ],
+   "roles": [
+    "Chief Executive Officer"
+   ],
+   "shares": 13318,
+   "avg_price": 10.3,
+   "value": 137166,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0002144747-26-000004",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144747/000214474726000004/0002144747-26-000004-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Vitesse Energy, Inc.",
+   "ticker": "VTS",
+   "insiders": [
+    "Henderson James P"
+   ],
+   "roles": [
+    "Chief Financial Officer"
+   ],
+   "shares": 10000,
+   "avg_price": 13.17,
+   "value": 131700,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001400706-26-000013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1400706/000140070626000013/0001400706-26-000013-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "51Talk Online Education Group",
+   "ticker": "COE",
+   "insiders": [
+    "Huang Jack Jiajia"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 13740,
+   "avg_price": 9.45,
+   "value": 129794,
+   "transaction_dates": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "accession": "0002029760-26-000012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659494/000202976026000012/0002029760-26-000012-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "ZIFF DAVIS, INC.",
+   "ticker": "ZD",
+   "insiders": [
+    "Shah Vivek"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 2650,
+   "avg_price": 47.74,
+   "value": 126511,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001214659-26-015995",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491021/000121465926015995/0001214659-26-015995-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Intapp, Inc.",
+   "ticker": "INTA",
+   "insiders": [
+    "HALL JOHN T"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 3000,
+   "avg_price": 41.9,
+   "value": 125685,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001565687-26-000195",
+   "url": "https://www.sec.gov/Archives/edgar/data/1106566/000156568726000195/0001565687-26-000195-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Stitch Fix, Inc.",
+   "ticker": "SFIX",
+   "insiders": [
+    "Amoo-Gottfried Kofi Owusu"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 32051,
+   "avg_price": 3.68,
+   "value": 118012,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001628280-26-081493",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838060/000162828026081493/0001628280-26-081493-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Ellington Financial Inc.",
+   "ticker": "EFC",
+   "insiders": [
+    "Penn Laurence"
+   ],
+   "roles": [
+    "CEO and President",
+    "Director"
+   ],
+   "shares": 10000,
+   "avg_price": 11.6,
+   "value": 115973,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001628280-26-081470",
+   "url": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026081470/0001628280-26-081470-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Arcus Biosciences, Inc.",
+   "ticker": "RCUS",
+   "insiders": [
+    "Goeltz II Robert C."
+   ],
+   "roles": [
+    "Chief Financial Officer"
+   ],
+   "shares": 7605,
+   "avg_price": 15.11,
+   "value": 114912,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001653881-26-000013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724521/000165388126000013/0001653881-26-000013-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Core Scientific, Inc./tx",
+   "ticker": "CORZ",
+   "insiders": [
+    "DUCHENE TODD M"
+   ],
+   "roles": [
+    "See remarks"
+   ],
+   "shares": 10000,
+   "avg_price": 11.46,
+   "value": 114600,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0000905148-26-005461",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000090514826005461/0000905148-26-005461-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Aurora Mobile Ltd",
+   "ticker": "JG",
+   "insiders": [
+    "Tang Kwok Hin"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 17829,
+   "avg_price": 6.28,
+   "value": 111966,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001104659-26-141466",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737339/000110465926141466/0001104659-26-141466-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Satellogic Inc.",
+   "ticker": "SATL",
+   "insiders": [
+    "Kennedy Kelly J."
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 40000,
+   "avg_price": 2.62,
+   "value": 104800,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001545591-26-000012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1545591/000154559126000012/0001545591-26-000012-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "PGIM High Yield Bond Fund, Inc.",
+   "ticker": "ISD",
+   "insiders": [
+    "Cignarella Robert"
+   ],
+   "roles": [],
+   "shares": 8900,
+   "avg_price": 11.17,
+   "value": 99445,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001601702-26-000002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601702/000160170226000002/0001601702-26-000002-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Expensify, Inc.",
+   "ticker": "EXFY",
+   "insiders": [
+    "Alvarez Divo Carlos Eduardo"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 71844,
+   "avg_price": 1.37,
+   "value": 98426,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0002104456-26-000039",
+   "url": "https://www.sec.gov/Archives/edgar/data/2104456/000210445626000039/0002104456-26-000039-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Blackstone Private Equity Strategies Fund L.P.",
+   "ticker": "",
+   "insiders": [
+    "James Christopher J."
+   ],
+   "roles": [
+    "Chairperson",
+    "Director"
+   ],
+   "shares": 2147,
+   "avg_price": 41.69,
+   "value": 89500,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515351",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930054/000119312526515351/0001193125-26-515351-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "ticker": "PESI",
+   "insiders": [
+    "Duggan Kerry C"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 6821,
+   "avg_price": 12.88,
+   "value": 87858,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058699",
+   "url": "https://www.sec.gov/Archives/edgar/data/1861456/000149315226058699/0001493152-26-058699-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "ESPEY MFG & ELECTRONICS CORP",
+   "ticker": "ESP",
+   "insiders": [
+    "WOOL MICHAEL W"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 2000,
+   "avg_price": 42.96,
+   "value": 85925,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001174947-26-001074",
+   "url": "https://www.sec.gov/Archives/edgar/data/33533/000117494726001074/0001174947-26-001074-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "OFG BANCORP",
+   "ticker": "OFG",
+   "insiders": [
+    "Garcia Rodriguez Roberto"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 1842,
+   "avg_price": 43.2,
+   "value": 79574,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001434653-26-000010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434653/000143465326000010/0001434653-26-000010-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "MEXICO FUND INC",
+   "ticker": "MXF",
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 3866,
+   "avg_price": 20.11,
+   "value": 77745,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001510281-26-000577",
+   "url": "https://www.sec.gov/Archives/edgar/data/65433/000151028126000577/0001510281-26-000577-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "TEEKAY CORP LTD",
+   "ticker": "TK",
+   "insiders": [
+    "Locke Simon Heidi"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 4600,
+   "avg_price": 14.49,
+   "value": 66654,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0000911971-26-000062",
+   "url": "https://www.sec.gov/Archives/edgar/data/1977117/000091197126000062/0000911971-26-000062-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "National CineMedia, Inc.",
+   "ticker": "NCMI",
+   "insiders": [
+    "Ng Ronnie Y."
+   ],
+   "roles": [
+    "Chief Financial Officer"
+   ],
+   "shares": 35207,
+   "avg_price": 1.61,
+   "value": 56578,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-515366",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377630/000119312526515366/0001193125-26-515366-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Monachil Credit Income Fund",
+   "ticker": "MONIX",
+   "insiders": [
+    "Meli Ali"
+   ],
+   "roles": [
+    "President and CEO",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 5500,
+   "avg_price": 10.05,
+   "value": 55275,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001953760-26-000002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953760/000195376026000002/0001953760-26-000002-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Opportunity Bancorp, Inc.",
+   "ticker": "OBMT",
+   "insiders": [
+    "Walsh Kenneth M"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 3295,
+   "avg_price": 16.12,
+   "value": 53115,
+   "transaction_dates": [
+    "2024-11-04"
+   ],
+   "accession": "0001437749-26-040933",
+   "url": "https://www.sec.gov/Archives/edgar/data/1478454/000143774926040933/0001437749-26-040933-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "GAIA, INC",
+   "ticker": "GAIA",
+   "insiders": [
+    "Carson, LLC",
+    "Momentis, LLC",
+    "Carson Group, Inc.",
+    "Omani R. Carson Living Trust",
+    "Jeanine M. Carson Living Trust",
+    "Carson Omani Rose",
+    "Carson Jeanine Marie"
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 35840,
+   "avg_price": 1.25,
+   "value": 44800,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0002162082-26-000012",
+   "url": "https://www.sec.gov/Archives/edgar/data/2165158/000216208226000012/0002162082-26-000012-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "NEW GERMANY FUND INC",
+   "ticker": "GF",
+   "insiders": [
+    "Saba Capital Management, L.P."
+   ],
+   "roles": [
+    "10% Owner"
+   ],
+   "shares": 4054,
+   "avg_price": 10.1,
+   "value": 40945,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001510281-26-000578",
+   "url": "https://www.sec.gov/Archives/edgar/data/858706/000151028126000578/0001510281-26-000578-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Telix Pharmaceuticals Ltd",
+   "ticker": "TLX",
+   "insiders": [
+    "Patti Darren Joel"
+   ],
+   "roles": [
+    "Group Chief Operating Officer"
+   ],
+   "shares": 2832,
+   "avg_price": 13.74,
+   "value": 38912,
+   "transaction_dates": [
+    "2026-12-21"
+   ],
+   "accession": "0001628280-26-081519",
+   "url": "https://www.sec.gov/Archives/edgar/data/2122492/000162828026081519/0001628280-26-081519-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "AGL Private Credit Income Fund",
+   "ticker": "",
+   "insiders": [
+    "Comer Wynne Richards"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 1634,
+   "avg_price": 23.21,
+   "value": 37920,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515291",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011498/000119312526515291/0001193125-26-515291-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "MIND TECHNOLOGY, INC",
+   "ticker": "MIND",
+   "insiders": [
+    "BLUM PETER H"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 8471,
+   "avg_price": 3.76,
+   "value": 31851,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001437749-26-040899",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062154/000143774926040899/0001437749-26-040899-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+   "ticker": "MHD",
+   "insiders": [
+    "KALINOSKI MICHAEL"
+   ],
+   "roles": [],
+   "shares": 3000,
+   "avg_price": 10.03,
+   "value": 30088,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-514975",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034665/000119312526514975/0001193125-26-514975-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "INTELLINETICS, INC.",
+   "ticker": "INLX",
+   "insiders": [
+    "SEID PAUL"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 10000,
+   "avg_price": 3.0,
+   "value": 30000,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001493152-26-058837",
+   "url": "https://www.sec.gov/Archives/edgar/data/1081745/000149315226058837/0001493152-26-058837-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "BLACKROCK MUNIYIELD QUALITY FUND III, INC.",
+   "ticker": "MYI",
+   "insiders": [
+    "KALINOSKI MICHAEL"
+   ],
+   "roles": [],
+   "shares": 3114,
+   "avg_price": 9.5,
+   "value": 29592,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-514952",
+   "url": "https://www.sec.gov/Archives/edgar/data/883412/000119312526514952/0001193125-26-514952-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Versa Bancorp",
+   "ticker": "VRSA",
+   "insiders": [
+    "Taylor David Roy"
+   ],
+   "roles": [
+    "See Remarks",
+    "Director"
+   ],
+   "shares": 1000,
+   "avg_price": 27.95,
+   "value": 27950,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001104659-26-141711",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161473/000110465926141711/0001104659-26-141711-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+   "ticker": "GAM",
+   "insiders": [
+    "Priest Jeffrey W"
+   ],
+   "roles": [
+    "President & CEO"
+   ],
+   "shares": 500,
+   "avg_price": 54.97,
+   "value": 27482,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0000040417-26-000064",
+   "url": "https://www.sec.gov/Archives/edgar/data/40417/000004041726000064/0000040417-26-000064-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Versa Bancorp",
+   "ticker": "VRSA",
+   "insiders": [
+    "Taylor David Roy"
+   ],
+   "roles": [
+    "See Remarks",
+    "Director"
+   ],
+   "shares": 1000,
+   "avg_price": 27.35,
+   "value": 27350,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001104659-26-141711",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161473/000110465926141711/0001104659-26-141711-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Blend Labs, Inc.",
+   "ticker": "BLND",
+   "insiders": [
+    "Ghamsari Nima"
+   ],
+   "roles": [
+    "HEAD OF BLEND",
+    "Director"
+   ],
+   "shares": 38087,
+   "avg_price": 0.61,
+   "value": 23271,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001870974-26-000040",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855747/000187097426000040/0001870974-26-000040-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Vivani Medical, Inc.",
+   "ticker": "VANI",
+   "insiders": [
+    "Williams Gregg"
+   ],
+   "roles": [
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 15713,
+   "avg_price": 1.41,
+   "value": 22113,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001554855-26-002537",
+   "url": "https://www.sec.gov/Archives/edgar/data/1266806/000155485526002537/0001554855-26-002537-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "National CineMedia, Inc.",
+   "ticker": "NCMI",
+   "insiders": [
+    "Woods Maria VG"
+   ],
+   "roles": [
+    "Chief Legal Officer"
+   ],
+   "shares": 12100,
+   "avg_price": 1.61,
+   "value": 19445,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-515368",
+   "url": "https://www.sec.gov/Archives/edgar/data/1377630/000119312526515368/0001193125-26-515368-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "AGL Private Credit Income Fund",
+   "ticker": "",
+   "insiders": [
+    "Boswell Taylor"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 817,
+   "avg_price": 23.21,
+   "value": 18960,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515294",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011498/000119312526515294/0001193125-26-515294-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "WILLAMETTE VALLEY VINEYARDS INC",
+   "ticker": "WVVI",
+   "insiders": [
+    "Osborn Michael Jordan"
+   ],
+   "roles": [
+    "Chief Executive Officer"
+   ],
+   "shares": 10000,
+   "avg_price": 1.76,
+   "value": 17648,
+   "transaction_dates": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "accession": "0001199835-26-000447",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071307/000119983526000447/0001199835-26-000447-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "ELTEK LTD",
+   "ticker": "ELTK",
+   "insiders": [
+    "Nissan Yitzhak"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 2491,
+   "avg_price": 5.46,
+   "value": 13613,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001178913-26-005933",
+   "url": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005933/0001178913-26-005933-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "LANDMARK BANCORP INC",
+   "ticker": "LARK",
+   "insiders": [
+    "LEWIS JIM"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 476,
+   "avg_price": 28.3,
+   "value": 13471,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058919",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141688/000149315226058919/0001493152-26-058919-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "Oak Valley Bancorp",
+   "ticker": "OVLY",
+   "insiders": [
+    "Barton Don"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 375,
+   "avg_price": 30.31,
+   "value": 11365,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001437749-26-040887",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442259/000143774926040887/0001437749-26-040887-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "TON Strategy Co",
+   "ticker": "TONX",
+   "insiders": [
+    "Marbach Mary"
+   ],
+   "roles": [
+    "General Counsel/Corp Secretary"
+   ],
+   "shares": 6511,
+   "avg_price": 1.61,
+   "value": 10483,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058844",
+   "url": "https://www.sec.gov/Archives/edgar/data/1486867/000149315226058844/0001493152-26-058844-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+   "ticker": "AGIG",
+   "insiders": [
+    "Gillespie Edward Oliver"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 16963,
+   "avg_price": 0.55,
+   "value": 9330,
+   "transaction_dates": [
+    "2026-12-22"
+   ],
+   "accession": "0001493152-26-058847",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156041/000149315226058847/0001493152-26-058847-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "AIM ImmunoTech Inc.",
+   "ticker": "AIM",
+   "insiders": [
+    "Equels Thomas K"
+   ],
+   "roles": [
+    "CEO & President",
+    "Director"
+   ],
+   "shares": 50000,
+   "avg_price": 0.15,
+   "value": 7750,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058753",
+   "url": "https://www.sec.gov/Archives/edgar/data/946644/000149315226058753/0001493152-26-058753-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "INTERNATIONAL TOWER HILL MINES LTD",
+   "ticker": "THM",
+   "insiders": [
+    "Wiens David Victor"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director"
+   ],
+   "shares": 5082,
+   "avg_price": 1.16,
+   "value": 5895,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001123292-26-001729",
+   "url": "https://www.sec.gov/Archives/edgar/data/1134115/000112329226001729/0001123292-26-001729-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+   "ticker": "MSC",
+   "insiders": [
+    "HO LAWRENCE YAU LUNG"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 18796,
+   "avg_price": 0.26,
+   "value": 4933,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-513912",
+   "url": "https://www.sec.gov/Archives/edgar/data/1958709/000119312526513912/0001193125-26-513912-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "Blackstone Private Equity Strategies Fund L.P.",
+   "ticker": "",
+   "insiders": [
+    "Morrison Thomas M"
+   ],
+   "roles": [
+    "President"
+   ],
+   "shares": 84,
+   "avg_price": 41.69,
+   "value": 3500,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001193125-26-515354",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930054/000119312526515354/0001193125-26-515354-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "LOGPROSTYLE INC.",
+   "ticker": "LGPS",
+   "insiders": [
+    "Nozawa Yasuyuki",
+    "Propolife, LLC"
+   ],
+   "roles": [
+    "Rep. Director, President & CEO",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 4000,
+   "avg_price": 0.56,
+   "value": 2220,
+   "transaction_dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "accession": "0001493152-26-058921",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040290/000149315226058921/0001493152-26-058921-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "17 Education & Technology Group Inc.",
+   "ticker": "YQ",
+   "insiders": [
+    "Liu Chang"
+   ],
+   "roles": [
+    "Chief Executive Officer",
+    "Director",
+    "10% Owner"
+   ],
+   "shares": 923,
+   "avg_price": 2.19,
+   "value": 2021,
+   "transaction_dates": [
+    "2026-12-28"
+   ],
+   "accession": "0001193125-26-514068",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526514068/0001193125-26-514068-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+   "ticker": "CTTH",
+   "insiders": [
+    "CTT PHARMACEUTICAL HOLDINGS, INC."
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 3000,
+   "avg_price": 0.1,
+   "value": 285,
+   "transaction_dates": [
+    "2026-12-30"
+   ],
+   "accession": "0001035422-26-000026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000103542226000026/0001035422-26-000026-index.htm"
+  },
+  {
+   "type": "sell",
+   "issuer": "VERISIGN INC/CA",
+   "ticker": "VRSN",
+   "insiders": [
+    "Armstrong Courtney D"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 1,
+   "avg_price": 295.35,
+   "value": 201,
+   "transaction_dates": [
+    "2026-10-07"
+   ],
+   "accession": "0001869319-26-000014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869319/000186931926000014/0001869319-26-000014-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "RENN Fund, Inc.",
+   "ticker": "RCG",
+   "insiders": [
+    "Brennan Alice C"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 21,
+   "avg_price": 2.67,
+   "value": 56,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001437749-26-040869",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770906/000143774926040869/0001437749-26-040869-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "RENN Fund, Inc.",
+   "ticker": "RCG",
+   "insiders": [
+    "Allen Anita L"
+   ],
+   "roles": [
+    "Director"
+   ],
+   "shares": 6,
+   "avg_price": 2.7,
+   "value": 16,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001437749-26-040878",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026778/000143774926040878/0001437749-26-040878-index.htm"
+  },
+  {
+   "type": "buy",
+   "issuer": "RENN Fund, Inc.",
+   "ticker": "RCG",
+   "insiders": [
+    "Russell Grimaldi"
+   ],
+   "roles": [
+    "CCO & Secretary"
+   ],
+   "shares": 3,
+   "avg_price": 2.65,
+   "value": 8,
+   "transaction_dates": [
+    "2026-12-29"
+   ],
+   "accession": "0001437749-26-040905",
+   "url": "https://www.sec.gov/Archives/edgar/data/919567/000143774926040905/0001437749-26-040905-index.htm"
+  }
+ ]
+}
